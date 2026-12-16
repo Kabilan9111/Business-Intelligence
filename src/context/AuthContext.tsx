@@ -1,5 +1,5 @@
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
-import { authAdapter } from '../services/authAdapter';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { authAdapter, clearStoredAuth } from '../services/authAdapter';
 import type { AuthResult, AuthSession, AuthUser, LoginCredentials, Permission } from '../types/auth';
 
 interface AuthContextValue {
@@ -15,6 +15,15 @@ const AuthContext = createContext<AuthContextValue | null>(null);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<AuthSession | null>(() => authAdapter.getSession());
+
+  useEffect(() => {
+    const handleUnauthorized = () => {
+      clearStoredAuth();
+      setSession(null);
+    };
+    window.addEventListener('bi:unauthorized', handleUnauthorized);
+    return () => window.removeEventListener('bi:unauthorized', handleUnauthorized);
+  }, []);
 
   const login = useCallback(async (credentials: LoginCredentials): Promise<AuthResult> => {
     const result = await authAdapter.login(credentials);

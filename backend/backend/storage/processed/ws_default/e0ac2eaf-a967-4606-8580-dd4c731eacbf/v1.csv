@@ -1,0 +1,1004 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,discount_pct,revenue,payment_method,order_status
+O00001,2025-03-27,C0105,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Net Banking,Cancelled
+O00002,2025-03-26,C0098,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,UPI,Cancelled
+O00003,2025-08-05,C0143,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.05,4936.2,Net Banking,Delivered
+O00004,2025-01-30,C0149,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,Cash on Delivery,Delivered
+O00005,2025-10-27,C0123,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Cash on Delivery,Returned
+O00006,2025-02-11,C0048,P1003,USB-C Hub,Electronics,1.0,1599,0.15,1359.15,UPI,Returned
+O00007,2025-03-03,C0146,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.1,4498.2,Credit Card,Returned
+O00008,2025-02-11,,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,Cash on Delivery,Returned
+O00009,2025-04-15,C0081,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Credit Card,Delivered
+O00010,2025-08-23,C0081,P1007,Cotton T-Shirt,Fashion,2.0,699,0.05,1328.1,UPI,Delivered
+O00011,2025-10-03,C0055,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Cash on Delivery,Delivered
+O00012,2025-05-06,C0095,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Debit Card,Delivered
+O00013,2025-12-01,C0136,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,UPI,Returned
+O00014,2025-05-16,C0030,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,UPI,Returned
+O00015,2025-11-06,C0054,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,Debit Card,Delivered
+O00016,2025-01-27,C0024,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.05,4936.2,Net Banking,Delivered
+O00017,2025-03-08,C0068,P1001,Wireless Mouse,Electronics,1.0,799,0.05,759.05,Credit Card,Cancelled
+O00018,2025-01-05,C0029,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,UPI,Delivered
+O00019,2025-10-26,C0142,P1009,Office Chair,Furniture,1.0,8999,0.05,8549.05,Credit Card,Cancelled
+O00020,2025-07-06,C0011,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,Debit Card,Delivered
+O00021,2025-10-14,C0105,P1004,Water Bottle,Home & Kitchen,1.0,499,0.05,474.05,Cash on Delivery,Delivered
+O00022,2025-07-31,C0007,P1004,Water Bottle,Home & Kitchen,2.0,499,0.0,998.0,Credit Card,Delivered
+O00023,2025-03-23,C0028,P1007,Cotton T-Shirt,Fashion,2.0,699,0.05,1328.1,Net Banking,Delivered
+O00024,2025-08-24,C0090,P1008,Notebook Set,Stationery,,299,0.0,598.0,Debit Card,Delivered
+O00025,2025-07-24,C0085,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Debit Card,Delivered
+O00026,2025-07-24,C0138,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Debit Card,Delivered
+O00027,2025-10-25,C0068,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,UPI,Delivered
+O00028,2025-06-10,C0112,P1010,Backpack,Fashion,4.0,1899,0.05,7216.2,Cash on Delivery,Returned
+O00029,2025-04-08,C0066,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,UPI,Cancelled
+O00030,2025-08-09,C0018,P1001,Wireless Mouse,Electronics,2.0,799,0.05,1518.1,Debit Card,Returned
+O00031,2025-09-17,C0080,P1006,Running Shoes,Fashion,1.0,3299,0.05,3134.05,Net Banking,Delivered
+O00032,2025-03-07,C0050,P1007,Cotton T-Shirt,Fashion,3.0,699,0.15,1782.45,Net Banking,Cancelled
+O00033,2025-10-08,C0001,P1003,USB-C Hub,Electronics,3.0,1599,0.1,4317.3,Debit Card,Delivered
+O00034,2025-11-07,C0083,P1004,Water Bottle,Home & Kitchen,4.0,499,0.15,1696.6,Net Banking,Cancelled
+O00035,2025-08-31,C0044,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,UPI,Delivered
+O00036,2025-05-01,C0080,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Credit Card,Delivered
+O00037,2025-05-06,C0122,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Cash on Delivery,Delivered
+O00038,2025-04-10,C0099,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Net Banking,Cancelled
+O00039,2025-02-24,C0109,P1004,Water Bottle,Home & Kitchen,2.0,499,0.0,998.0,Credit Card,Delivered
+O00040,2025-10-13,C0064,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,UPI,Cancelled
+O00041,2025-10-14,C0082,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Net Banking,Returned
+O00042,2025-08-17,C0041,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,  UPI ,Cancelled
+O00043,2025-09-24,C0125,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Credit Card,Delivered
+O00044,2025-05-01,C0070,P1008,Notebook Set,Stationery,1.0,299,0.05,284.05,Debit Card,Delivered
+O00045,2025-03-19,C0060,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Net Banking,Delivered
+O00046,2025-07-28,C0085,P1004,Water Bottle,Home & Kitchen,1.0,499,0.1,449.1,Cash on Delivery,Cancelled
+O00047,2025-08-04,C0100,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Cash on Delivery,Delivered
+O00048,2025-01-04,C0091,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Debit Card,Cancelled
+O00049,2025-04-23,C0070,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Net Banking,Cancelled
+O00050,2025-12-09,C0104,P1001,Wireless Mouse,Electronics,4.0,799,0.05,3036.2,Credit Card,Cancelled
+O00051,2025-10-31,C0145,P1003,USB-C Hub,Electronics,1.0,1599,0.1,1439.1,UPI,Delivered
+O00052,2025-04-04,C0013,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Debit Card,Cancelled
+O00053,2025-06-17,C0087,P1006,Running Shoes,Fashion,2.0,3299,0.1,5938.2,Net Banking,Delivered
+O00054,2025-08-29,C0005,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Cash on Delivery,Delivered
+O00055,2025-11-30,C0011,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,UPI,Delivered
+O00056,2025-03-20,C0062,P1004,Water Bottle,Home & Kitchen,1.0,499,0.15,424.15,Credit Card,Cancelled
+O00057,2025-12-25,C0066,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.1,4498.2,Debit Card,Delivered
+O00058,2025-06-09,C0028,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,Cash on Delivery,Delivered
+O00059,,C0020,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,Cash on Delivery,Delivered
+O00060,2025-03-03,C0145,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,UPI,Delivered
+O00061,2025-02-05,C0130,P1009,Office Chair,Furniture,4.0,8999,0.05,34196.2,Debit Card,Delivered
+O00062,2025-08-10,C0093,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Net Banking,Delivered
+O00063,2025-11-30,C0070,P1007,Cotton T-Shirt,Fashion,2.0,699,0.15,1188.3,Cash on Delivery,Returned
+O00064,2025-10-31,C0069,P1008,Notebook Set,Stationery,4.0,299,0.1,1076.4,Debit Card,Delivered
+O00065,2025-05-05,C0119,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.1,6747.3,Cash on Delivery,Returned
+O00066,2025-09-11,C0084,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Credit Card,Cancelled
+O00067,2025-06-24,C0072,P1004,Water Bottle,Home & Kitchen,3.0,499,0.05,1422.15,Cash on Delivery,Delivered
+O00068,2025-04-08,C0022,P1009,Office Chair,Furniture,1.0,8999,0.15,7649.15,Credit Card,Cancelled
+O00069,2025-11-27,C0126,P1008,Notebook Set,Stationery,2.0,299,0.1,538.2,Net Banking,Delivered
+O00070,2025-07-27,C0063,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,Debit Card,Returned
+O00071,2025-09-29,C0089,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,Net Banking,Returned
+O00072,2025-05-19,C0079,P1006,Running Shoes,Fashion,3.0,3299,0.1,8907.3,Debit Card,Delivered
+O00073,2025-03-03,C0138,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.05,4748.1,Credit Card,Delivered
+O00074,2025-10-29,C0135,P1004,Water Bottle,Home & Kitchen,4.0,499,0.05,1896.2,Cash on Delivery,Delivered
+O00075,2025-04-27,C0093,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.05,4748.1,Credit Card,Delivered
+O00076,2025-01-24,C0014,P1001,Wireless Mouse,Electronics,2.0,799,0.05,1518.1,Cash on Delivery,Delivered
+O00077,2025-01-07,C0147,P1003,USB-C Hub,electronics,4.0,1599,0.0,6396.0,Debit Card,Cancelled
+O00078,2025-04-05,C0014,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,Debit Card,Cancelled
+O00079,2025-09-09,C0019,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.1,2249.1,Cash on Delivery,Delivered
+O00080,2025-06-05,C0022,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,Credit Card,Delivered
+O00081,2025-11-02,C0058,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,Cash on Delivery,Cancelled
+O00082,2025-10-29,C0110,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,Debit Card,Returned
+O00083,2025-02-20,C0054,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,Credit Card,Delivered
+O00084,2025-03-30,C0142,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.0,4998.0,UPI,Delivered
+O00085,2025-12-19,C0121,P1001,Wireless Mouse,Electronics,4.0,799,0.1,2876.4,Debit Card,Delivered
+O00086,2025-12-26,C0117,P1004,Water Bottle,Home & Kitchen,3.0,499,0.05,1422.15,UPI,Delivered
+O00087,2025-02-28,C0140,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.1,2338.2,Credit Card,Delivered
+O00088,2025-01-31,C0043,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Debit Card,Returned
+O00089,2025-03-05,C0120,P1010,Backpack,Fashion,3.0,1899,0.1,5127.3,Debit Card,Cancelled
+O00090,2025-02-11,C0011,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,Net Banking,Delivered
+O00091,2025-02-16,C0059,P1010,Backpack,Fashion,3.0,1899,0.0,5697.0,Cash on Delivery,Returned
+O00092,2025-01-21,C0045,P1001,Wireless Mouse,Electronics,3.0,799,0.15,2037.45,Net Banking,Returned
+O00093,2025-10-27,C0112,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,Net Banking,Delivered
+O00094,2025-06-20,C0083,P1008,Notebook Set,Stationery,3.0,299,0.1,807.3,UPI,Delivered
+O00095,2025-05-28,C0103,P1006,Running Shoes,Fashion,4.0,3299,0.1,11876.4,Cash on Delivery,Delivered
+O00096,2025-05-10,C0083,P1008,Notebook Set,Stationery,1.0,299,0.05,284.05,UPI,Cancelled
+O00097,2025-08-25,C0106,P1009,Office Chair,Furniture,1.0,8999,0.15,7649.15,UPI,Delivered
+O00098,2025-09-13,C0114,P1009,Office Chair,Furniture,3.0,8999,0.15,22947.45,UPI,Delivered
+O00099,2025-08-13,C0125,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,UPI,Delivered
+O00100,2025-06-09,C0142,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,UPI,Returned
+O00101,2025-02-28,C0119,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,UPI,Delivered
+O00102,2025-12-28,C0070,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,Net Banking,Cancelled
+O00103,2025-10-10,C0038,P1008,Notebook Set,Stationery,2.0,299,0.1,,Net Banking,Delivered
+O00104,2025-05-22,C0107,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Debit Card,Returned
+O00105,2025-06-02,C0149,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.05,1234.05,Net Banking,Delivered
+O00106,2025-06-20,C0142,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,Cash on Delivery,Cancelled
+O00107,2025-12-24,C0062,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,Cash on Delivery,Cancelled
+O00108,2025-06-12,C0122,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,Net Banking,Cancelled
+O00109,2025-03-06,C0129,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,Cash on Delivery,Delivered
+O00110,2025-09-27,C0117,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,UPI,Delivered
+O00111,2025-08-29,C0068,P1007,Cotton T-Shirt,Fashion,2.0,699,0.0,1398.0,Debit Card,Returned
+O00112,2025-12-12,C0137,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Net Banking,Delivered
+O00113,2025-02-05,C0061,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,Debit Card,Delivered
+O00114,2025-11-21,C0026,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,Net Banking,Delivered
+O00115,2025-06-16,C0015,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Debit Card,Delivered
+O00116,2025-05-06,C0136,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Net Banking,Returned
+O00117,2025-02-10,C0098,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Cash on Delivery,Delivered
+O00118,2025-08-25,C0066,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Net Banking,Delivered
+O00119,2025-12-13,C0140,P1001,Wireless Mouse,Electronics,4.0,799,0.05,3036.2,Credit Card,Delivered
+O00120,2025-06-03,C0109,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,Debit Card,Cancelled
+O00121,2025-09-05,C0028,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.1,2338.2,Credit Card,Cancelled
+O00122,2025-06-01,C0076,P1010,Backpack,Fashion,3.0,1899,0.15,4842.45,UPI,Cancelled
+O00123,2025-12-18,C0013,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.15,1104.15,Cash on Delivery,Cancelled
+O00124,2025-06-30,C0057,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.15,2208.3,Credit Card,Returned
+O00125,2025-11-18,C0011,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Debit Card,Cancelled
+O00126,2025-02-16,C0076,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Debit Card,Cancelled
+O00127,2025-10-04,C0094,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Cash on Delivery,Returned
+O00128,2025-09-04,C0076,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Debit Card,Delivered
+O00129,2025-04-26,C0102,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Cash on Delivery,Delivered
+O00130,2025-05-16,C0138,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,UPI,Cancelled
+O00131,2025-07-15,C0096,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,UPI,Delivered
+O00132,2025-10-15,C0084,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,Cash on Delivery,Delivered
+O00133,2025-11-29,C0105,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.05,9496.2,UPI,Delivered
+O00134,2025-09-10,C0030,P1001,Wireless Mouse,Electronics,1.0,799,0.05,759.05,UPI,Delivered
+O00135,2025-08-21,C0095,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Cash on Delivery,Cancelled
+O00136,2025-12-02,C0026,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Net Banking,Returned
+O00137,2025-12-20,C0095,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Credit Card,Cancelled
+O00138,2025-02-20,C0095,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,Cash on Delivery,Delivered
+O00139,2025-04-08,C0032,P1001,Wireless Mouse,Electronics,4.0,799,0.05,3036.2,Net Banking,Delivered
+O00140,2025-06-20,C0063,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Credit Card,Returned
+O00141,2025-04-17,C0056,P1004,Water Bottle,Home & Kitchen,1.0,499,0.15,424.15,Credit Card,Delivered
+O00142,2025-03-16,C0034,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,Cash on Delivery,Delivered
+O00143,2025-03-09,C0004,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Debit Card,Delivered
+O00144,2025-03-31,C0068,P1010,Backpack,Fashion,3.0,1899,0.0,5697.0,UPI,Delivered
+O00145,2025-09-01,C0115,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Debit Card,Returned
+O00146,2025-09-15,C0057,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Cash on Delivery,Delivered
+O00147,2025-11-26,C0008,P1009,Office Chair,Furniture,3.0,8999,0.1,24297.3,UPI,Cancelled
+O00148,2025-09-09,C0114,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,UPI,Delivered
+O00149,2025-03-06,C0071,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Cash on Delivery,Returned
+O00150,2025-11-02,C0136,P1009,Office Chair,Furniture,3.0,8999,0.1,24297.3,Debit Card,Cancelled
+O00151,2025-12-26,C0030,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Cash on Delivery,delivered
+O00152,2025-07-31,C0087,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Net Banking,Cancelled
+O00153,2025-08-07,C0081,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Debit Card,Delivered
+O00154,2025-02-16,C0022,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,UPI,Cancelled
+O00155,2025-10-12,C0016,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,Cash on Delivery,Returned
+O00156,2025-07-30,C0091,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Net Banking,Delivered
+O00157,2025-02-23,C0148,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,Cash on Delivery,Delivered
+O00158,2025-02-25,C0090,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,Cash on Delivery,Delivered
+O00159,2025-04-26,C0110,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Cash on Delivery,Returned
+O00160,2025-12-03,C0069,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,UPI,Delivered
+O00161,2025-06-29,C0002,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,Credit Card,Delivered
+O00162,2025-03-14,C0008,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,UPI,Returned
+O00163,2025-08-21,C0088,P1004,Water Bottle,Home & Kitchen,4.0,499,0.1,1796.4,Credit Card,Delivered
+O00164,2025-11-02,C0022,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,UPI,Delivered
+O00165,2025-05-20,C0114,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Net Banking,Cancelled
+O00166,2025-05-20,C0056,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Cash on Delivery,Delivered
+O00167,2025-05-26,C0125,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Cash on Delivery,Delivered
+O00168,2025-11-03,C0015,P1001,Wireless Mouse,Electronics,2.0,799,0.1,1438.2,UPI,Delivered
+O00169,2025-05-11,C0075,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Debit Card,Delivered
+O00170,2025-03-31,C0034,P1001,Wireless Mouse,Electronics,4.0,799,0.1,2876.4,Net Banking,Returned
+O00171,2025-07-23,C0011,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,Net Banking,Delivered
+O00172,2025-10-22,C0110,P1008,Notebook Set,Stationery,1.0,299,0.05,284.05,Cash on Delivery,Cancelled
+O00173,2025-07-27,C0006,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Debit Card,Delivered
+O00174,2025-02-15,C0112,P1010,Backpack,Fashion,4.0,1899,0.05,7216.2,UPI,Delivered
+O00175,2025-02-10,C0102,P1007,Cotton T-Shirt,Fashion,4.0,699,0.15,2376.6,Debit Card,Delivered
+O00176,2025-02-09,C0131,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,UPI,Returned
+O00177,2025-06-29,C0038,P1009,Office Chair,Furniture,2.0,8999,0.05,17098.1,Credit Card,Delivered
+O00178,2025-03-30,C0040,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,UPI,Delivered
+O00179,2025-10-24,C0115,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Cash on Delivery,Returned
+O00180,2025-08-14,C0018,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Net Banking,Cancelled
+O00181,2025-01-29,C0091,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Cash on Delivery,Delivered
+O00182,2025-01-20,C0015,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,Debit Card,Delivered
+O00183,2025-11-01,C0130,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.15,2124.15,Net Banking,Cancelled
+O00184,2025-10-20,C0049,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Debit Card,Returned
+O00185,2025-08-19,C0027,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Debit Card,Delivered
+O00186,2025-05-07,C0113,P1009,Office Chair,Furniture,2.0,8999,0.0,17998.0,Net Banking,Returned
+O00187,2025-07-10,C0073,P1009,Office Chair,Furniture,2.0,8999,0.05,17098.1,Net Banking,Cancelled
+O00188,2025-02-03,C0085,P1006,Running Shoes,Fashion,1.0,3299,0.05,3134.05,UPI,Returned
+O00189,2025-12-03,C0039,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,Debit Card,Delivered
+O00190,2025-06-08,C0101,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,Credit Card,Returned
+O00191,2025-07-12,C0085,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Credit Card,Returned
+O00192,2025-07-05,C0005,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,Debit Card,Delivered
+O00193,2025-09-06,C0050,P1003,USB-C Hub,Electronics,2.0,1599,0.05,3038.1,Credit Card,Delivered
+O00194,2025-02-21,C0130,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,Cash on Delivery,Returned
+O00195,2025-03-09,C0097,P1001,Wireless Mouse,Electronics,3.0,799,0.15,2037.45,Credit Card,Delivered
+O00196,2025-01-23,C0106,P1003,USB-C Hub,Electronics,2.0,1599,0.1,2878.2,Debit Card,Delivered
+O00197,2025-04-30,C0137,P1008,Notebook Set,Stationery,3.0,299,0.1,807.3,Credit Card,Delivered
+O00198,2025-12-14,C0147,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,Net Banking,Cancelled
+O00199,2025-09-28,C0108,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.15,4416.6,Credit Card,Delivered
+O00200,2025-01-27,C0124,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,Debit Card,Returned
+O00201,2025-02-12,C0042,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.05,2374.05,Debit Card,Cancelled
+O00202,2025-02-16,C0057,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Net Banking,Delivered
+O00203,2025-07-22,C0129,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,Debit Card,Delivered
+O00204,2025-04-25,C0008,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Debit Card,Delivered
+O00205,2025-01-20,C0074,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Net Banking,Delivered
+O00206,2025-01-03,C0021,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,UPI,Delivered
+O00207,2025-11-08,C0136,P1004,Water Bottle,Home & Kitchen,2.0,499,0.15,848.3,Net Banking,Delivered
+O00208,2025-03-04,C0013,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Credit Card,Cancelled
+O00209,2025-02-26,C0128,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Cash on Delivery,Returned
+O00210,2025-05-30,C0110,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,UPI,Returned
+O00211,2025-08-02,C0048,P1006,Running Shoes,Fashion,2.0,3299,0.15,5608.3,UPI,Returned
+O00212,2025-10-06,C0130,P1006,Running Shoes,Fashion,1.0,3299,0.15,2804.15,Cash on Delivery,Returned
+O00213,2025-01-23,C0100,P1001,Wireless Mouse,Electronics,4.0,799,0.1,2876.4,Debit Card,Delivered
+O00214,2025-06-26,C0062,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,UPI,Returned
+O00215,2025-06-30,C0140,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Debit Card,Delivered
+O00216,2025-03-11,C0017,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Net Banking,Delivered
+O00217,2025-04-13,C0011,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Debit Card,Delivered
+O00218,2025-08-31,C0065,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,UPI,Delivered
+O00219,2025-12-02,C0085,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Debit Card,Delivered
+O00220,2025-08-14,C0099,P1006,Running Shoes,Fashion,4.0,3299,0.1,11876.4,Debit Card,Delivered
+O00221,2025-09-23,C0069,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,UPI,Cancelled
+O00222,2025-04-03,C0140,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,Debit Card,Delivered
+O00223,2025-12-05,C0076,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.05,2374.05,Debit Card,Cancelled
+O00224,2025-12-20,C0114,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Debit Card,Cancelled
+O00225,2025-08-11,C0071,P1001,Wireless Mouse,Electronics,3.0,799,0.15,2037.45,UPI,Delivered
+O00226,2025-12-14,C0041,P1007,Cotton T-Shirt,Fashion,3.0,699,0.15,1782.45,UPI,Delivered
+O00227,2025-03-06,C0018,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Credit Card,Delivered
+O00228,2025-01-17,C0040,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,Net Banking,Delivered
+O00229,2025-10-21,C0036,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Cash on Delivery,Delivered
+O00230,2025-05-08,C0030,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,UPI,Delivered
+O00231,2025-03-02,C0068,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Debit Card,Cancelled
+O00232,2025-04-13,C0032,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Credit Card,Delivered
+O00233,2025-02-14,C0082,P1008,Notebook Set,Stationery,2.0,299,0.1,538.2,Debit Card,Delivered
+O00234,2025-03-22,C0045,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Debit Card,Returned
+O00235,2025-03-13,C0061,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Net Banking,Delivered
+O00236,2025-10-10,C0034,P1006,Running Shoes,Fashion,3.0,3299,0.1,8907.3,Cash on Delivery,Delivered
+O00237,2025-09-03,C0135,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.1,6747.3,Net Banking,Cancelled
+O00238,2025-06-12,C0019,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,Net Banking,Cancelled
+O00239,2025-10-10,C0047,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Credit Card,Cancelled
+O00240,2025-09-23,C0040,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Debit Card,Delivered
+O00241,2025-06-27,C0133,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Debit Card,Delivered
+O00242,2025-05-21,C0033,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.15,2208.3,Debit Card,Returned
+O00243,2025-11-25,C0044,P1009,Office Chair,Furniture,1.0,8999,0.15,7649.15,Cash on Delivery,Returned
+O00244,2025-11-06,C0087,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,Cash on Delivery,Delivered
+O00245,2025-11-25,C0148,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Debit Card,Delivered
+O00246,2025-11-24,C0008,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,Net Banking,Returned
+O00247,2025-05-06,C0104,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.1,3507.3,Debit Card,Cancelled
+O00248,2025-08-14,C0107,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Net Banking,Cancelled
+O00249,2025-03-15,C0081,P1004,Water Bottle,Home & Kitchen,3.0,499,0.15,1272.45,Debit Card,Delivered
+O00250,2025-09-21,C0144,P1007,Cotton T-Shirt,Fashion,2.0,699,0.05,1328.1,UPI,Delivered
+O00251,2025-05-17,C0116,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,Credit Card,Delivered
+O00252,2025-07-16,C0108,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.05,2374.05,Credit Card,Delivered
+O00253,2025-03-23,C0128,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Cash on Delivery,Cancelled
+O00254,2025-01-12,C0024,P1008,Notebook Set,Stationery,3.0,299,0.1,807.3,Net Banking,Returned
+O00255,2025-10-26,C0091,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,UPI,Delivered
+O00256,2025-12-01,C0121,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.15,4416.6,Debit Card,Returned
+O00257,2025-03-10,C0068,P1001,Wireless Mouse,Electronics,1.0,799,0.1,719.1,Debit Card,Cancelled
+O00258,2025-01-27,C0146,P1006,Running Shoes,Fashion,1.0,3299,0.1,2969.1,Cash on Delivery,Delivered
+O00259,2025-07-17,C0130,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Net Banking,Returned
+O00260,2025-02-19,C0101,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Debit Card,Delivered
+O00261,2025-04-12,C0131,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Net Banking,Returned
+O00262,2025-03-12,C0086,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Net Banking,Returned
+O00263,2025-09-21,C0036,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,Debit Card,Returned
+O00264,2025-11-12,C0077,P1006,Running Shoes,Fashion,2.0,3299,0.1,5938.2,Cash on Delivery,Delivered
+O00265,2025-06-03,C0122,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,UPI,Delivered
+O00266,2025-10-26,C0079,P1006,Running Shoes,Fashion,1.0,3299,0.1,2969.1,UPI,Returned
+O00267,2025-10-23,C0059,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,UPI,Returned
+O00268,2025-11-19,C0098,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,Credit Card,Delivered
+O00269,2025-01-10,C0113,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Debit Card,Cancelled
+O00270,2025-07-30,C0129,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,Cash on Delivery,Cancelled
+O00271,2025-04-17,C0144,P1001,Wireless Mouse,Electronics,2.0,799,0.15,1358.3,Debit Card,Cancelled
+O00272,2025-03-30,C0118,P1009,Office Chair,Furniture,4.0,8999,0.05,34196.2,Cash on Delivery,Delivered
+O00273,2025-11-09,C0124,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Credit Card,Delivered
+O00274,2025-06-02,C0074,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Credit Card,Cancelled
+O00275,2025-10-14,C0071,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,Debit Card,Delivered
+O00276,2025-06-26,C0038,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Debit Card,Delivered
+O00277,2025-08-15,C0066,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.05,1234.05,Net Banking,Delivered
+O00278,2025-12-23,C0070,P1004,Water Bottle,Home & Kitchen,3.0,499,0.15,1272.45,Credit Card,Delivered
+O00279,2025-01-26,C0136,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Credit Card,Delivered
+O00280,2025-06-19,C0121,P1001,Wireless Mouse,Electronics,1.0,799,0.1,719.1,UPI,Delivered
+O00281,2025-12-01,C0122,P1001,Wireless Mouse,Electronics,2.0,799,0.1,1438.2,Net Banking,Delivered
+O00282,2025-11-27,C0016,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,UPI,Returned
+O00283,2025-08-02,C0046,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,UPI,Cancelled
+O00284,2025-01-20,C0003,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,Debit Card,Returned
+O00285,2025-05-26,C0117,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,Cash on Delivery,Returned
+O00286,2025-08-28,C0070,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,Credit Card,Delivered
+O00287,2025-11-28,C0066,P1006,Running Shoes,Fashion,2.0,3299,0.1,5938.2,Credit Card,Delivered
+O00288,2025-12-12,C0050,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,Credit Card,Returned
+O00289,2025-06-17,C0023,P1007,Cotton T-Shirt,Fashion,4.0,699,0.15,2376.6,Net Banking,Delivered
+O00290,2025-06-15,C0064,P1003,USB-C Hub,Electronics,2.0,1599,0.1,2878.2,UPI,Delivered
+O00291,2025-05-17,C0085,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Debit Card,Returned
+O00292,2025-12-01,C0093,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,Credit Card,Delivered
+O00293,2025-03-23,C0104,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.05,9496.2,Cash on Delivery,Delivered
+O00294,2025-11-11,C0057,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.05,7122.15,Credit Card,Delivered
+O00295,2025-11-07,C0096,P1008,Notebook Set,Stationery,2.0,299,0.1,538.2,Net Banking,Returned
+O00296,2025-12-15,C0021,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Cash on Delivery,Cancelled
+O00297,2025-10-16,C0029,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,UPI,Returned
+O00298,2025-10-02,C0039,P1009,Office Chair,Furniture,2.0,8999,0.15,15298.3,Credit Card,Delivered
+O00299,2025-12-15,C0053,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Cash on Delivery,Cancelled
+O00300,2025-08-21,C0034,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,Cash on Delivery,Cancelled
+O00301,2025-08-25,C0079,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,UPI,Cancelled
+O00302,2025-10-24,C0019,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,UPI,Cancelled
+O00303,2025-01-31,C0018,P1006,Running Shoes,Fashion,1.0,3299,0.15,2804.15,Net Banking,Delivered
+O00304,2025-03-11,C0108,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,Debit Card,Cancelled
+O00305,2025-02-11,C0139,P1008,Notebook Set,Stationery,4.0,299,0.1,1076.4,Credit Card,Delivered
+O00306,2025-07-21,C0136,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.15,4248.3,Credit Card,Delivered
+O00307,2025-08-26,C0140,P1001,Wireless Mouse,Electronics,1.0,799,0.05,759.05,Net Banking,Returned
+O00308,2025-08-24,C0089,P1007,Cotton T-Shirt,Fashion,2.0,699,0.0,1398.0,Credit Card,Delivered
+O00309,2025-12-05,C0108,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Cash on Delivery,Delivered
+O00310,2025-02-21,C0009,P1004,Water Bottle,Home & Kitchen,2.0,499,0.0,998.0,Net Banking,Returned
+O00311,2025-07-25,C0113,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,Credit Card,Returned
+O00312,2025-09-15,C0075,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Credit Card,Returned
+O00313,2025-06-04,C0037,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Cash on Delivery,Delivered
+O00314,2025-02-01,C0143,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,Cash on Delivery,Delivered
+O00315,2025-06-26,C0098,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Cash on Delivery,Delivered
+O00316,2025-06-03,C0097,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Credit Card,Returned
+O00317,2025-06-03,C0037,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Net Banking,Delivered
+O00318,2025-10-13,C0136,P1009,Office Chair,Furniture,4.0,8999,0.1,32396.4,Credit Card,Cancelled
+O00319,2025-06-19,C0021,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,Net Banking,Delivered
+O00320,2025-05-18,C0097,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.0,4998.0,Cash on Delivery,Returned
+O00321,2025-10-28,C0144,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Credit Card,Cancelled
+O00322,2025-01-08,C0055,P1004,Water Bottle,Home & Kitchen,3.0,499,0.05,1422.15,Credit Card,Delivered
+O00323,2025-12-27,C0053,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,Net Banking,Delivered
+O00324,2025-07-14,C0120,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Cash on Delivery,Delivered
+O00325,2025-09-20,C0128,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,Net Banking,Delivered
+O00326,2025-07-09,C0081,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,Net Banking,Delivered
+O00327,2025-01-09,C0067,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Cash on Delivery,Returned
+O00328,2025-03-20,C0051,P1010,Backpack,Fashion,4.0,1899,0.05,7216.2,Debit Card,Delivered
+O00329,2025-10-09,C0087,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Debit Card,Cancelled
+O00330,2025-06-30,C0044,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Credit Card,Returned
+O00331,2025-11-25,C0016,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,Cash on Delivery,Delivered
+O00332,2025-07-31,C0036,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Credit Card,Delivered
+O00333,2025-09-16,C0117,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Debit Card,Delivered
+O00334,2025-01-09,C0002,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Cash on Delivery,Returned
+O00335,2025-09-29,C0071,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Cash on Delivery,Delivered
+O00336,2025-02-24,C0025,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,Cash on Delivery,Delivered
+O00337,2025-09-27,C0065,P1004,Water Bottle,Home & Kitchen,2.0,499,0.15,848.3,Debit Card,Delivered
+O00338,2025-07-27,C0118,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Cash on Delivery,Delivered
+O00339,2025-12-01,C0009,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,UPI,Cancelled
+O00340,2025-09-01,C0015,P1007,Cotton T-Shirt,Fashion,4.0,699,0.15,2376.6,UPI,Delivered
+O00341,2025-11-27,C0085,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.1,8996.4,Cash on Delivery,Delivered
+O00342,2025-04-19,C0146,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Net Banking,Delivered
+O00343,2025-10-06,C0145,P1001,Wireless Mouse,Electronics,1.0,799,0.05,759.05,UPI,Delivered
+O00344,2025-10-28,C0037,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Net Banking,Delivered
+O00345,2025-05-04,C0146,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.15,2208.3,Net Banking,Returned
+O00346,2025-12-19,C0021,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Cash on Delivery,Delivered
+O00347,2025-04-29,C0020,P1001,Wireless Mouse,Electronics,1.0,799,0.1,719.1,Debit Card,Returned
+O00348,2025-01-16,C0070,P1010,Backpack,Fashion,4.0,1899,0.05,7216.2,Net Banking,Cancelled
+O00349,2025-07-12,C0111,P1004,Water Bottle,Home & Kitchen,3.0,499,0.15,1272.45,Credit Card,Returned
+O00350,2025-06-01,C0064,P1007,Cotton T-Shirt,Fashion,1.0,699,0.15,594.15,UPI,Delivered
+O00351,2025-12-31,C0040,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.1,2338.2,Net Banking,Delivered
+O00352,2025-01-03,C0079,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Net Banking,Delivered
+O00353,2025-02-14,C0048,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Net Banking,Cancelled
+O00354,2025-01-14,C0023,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Debit Card,Returned
+O00355,2025-01-07,C0075,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.1,6747.3,Net Banking,Cancelled
+O00356,2025-09-24,C0044,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.15,4248.3,Net Banking,Delivered
+O00357,2025-05-18,C0127,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,Credit Card,Delivered
+O00358,2025-08-04,C0077,P1003,USB-C Hub,Electronics,4.0,1599,0.05,6076.2,Net Banking,Delivered
+O00359,2025-11-17,C0127,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Cash on Delivery,Returned
+O00360,2025-03-11,C0078,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,UPI,Cancelled
+O00361,2025-08-14,C0086,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,Net Banking,Returned
+O00362,2025-11-05,C0052,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,Net Banking,Delivered
+O00363,2025-05-30,C0126,P1003,USB-C Hub,Electronics,4.0,1599,0.05,6076.2,Cash on Delivery,Delivered
+O00364,2025-07-21,C0094,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,UPI,Returned
+O00365,2025-01-14,C0119,P1004,Water Bottle,Home & Kitchen,2.0,499,0.15,848.3,Credit Card,Cancelled
+O00366,2025-12-11,C0128,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.1,1169.1,Credit Card,Delivered
+O00367,2025-08-05,C0097,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,UPI,Cancelled
+O00368,2025-07-25,C0137,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,Cash on Delivery,Cancelled
+O00369,2025-12-26,C0138,P1009,Office Chair,Furniture,1.0,8999,0.05,8549.05,Cash on Delivery,Delivered
+O00370,2025-03-27,C0012,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.05,4748.1,Cash on Delivery,Cancelled
+O00371,2025-01-06,C0026,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Debit Card,Delivered
+O00372,2025-07-11,C0101,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Net Banking,Returned
+O00373,2025-01-13,C0124,P1009,Office Chair,Furniture,2.0,8999,0.05,17098.1,UPI,Delivered
+O00374,2025-03-14,C0090,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Debit Card,Delivered
+O00375,2025-09-05,C0090,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,Net Banking,Delivered
+O00376,2025-02-04,C0077,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,UPI,Delivered
+O00377,2025-12-13,C0043,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Credit Card,Returned
+O00378,2025-10-14,C0110,P1003,USB-C Hub,Electronics,2.0,1599,0.05,3038.1,Net Banking,Delivered
+O00379,2025-11-24,C0111,P1007,Cotton T-Shirt,Fashion,2.0,699,0.0,1398.0,Net Banking,Delivered
+O00380,2025-10-31,C0110,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Net Banking,Delivered
+O00381,2025-12-27,C0017,P1004,Water Bottle,Home & Kitchen,2.0,499,0.05,948.1,Cash on Delivery,Delivered
+O00382,2025-06-16,C0051,P1009,Office Chair,Furniture,2.0,8999,0.05,17098.1,Net Banking,Delivered
+O00383,2025-11-24,C0081,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.15,4416.6,Cash on Delivery,Cancelled
+O00384,2025-02-28,C0090,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,Debit Card,Cancelled
+O00385,2025-11-11,C0022,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,Credit Card,Delivered
+O00386,2025-03-01,C0047,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.05,4748.1,Debit Card,Delivered
+O00387,2025-11-02,C0036,P1009,Office Chair,Furniture,4.0,8999,0.1,32396.4,Cash on Delivery,Cancelled
+O00388,2025-11-22,C0138,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Credit Card,Returned
+O00389,2025-03-13,C0048,P1003,USB-C Hub,Electronics,4.0,1599,0.05,6076.2,Debit Card,Cancelled
+O00390,2025-01-05,C0125,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,Credit Card,Delivered
+O00391,2025-12-17,C0126,P1007,Cotton T-Shirt,Fashion,4.0,699,0.1,2516.4,Net Banking,Cancelled
+O00392,2025-10-17,C0008,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Credit Card,Delivered
+O00393,2025-10-03,C0074,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Credit Card,Cancelled
+O00394,2025-09-19,C0029,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,Cash on Delivery,Delivered
+O00395,2025-01-22,C0113,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Cash on Delivery,Delivered
+O00396,2025-06-02,C0009,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Net Banking,Delivered
+O00397,2025-03-02,C0061,P1006,Running Shoes,Fashion,1.0,3299,0.1,2969.1,Credit Card,Returned
+O00398,2025-11-12,C0036,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Credit Card,Delivered
+O00399,2025-05-24,C0138,P1001,Wireless Mouse,Electronics,3.0,799,0.15,2037.45,Credit Card,Delivered
+O00400,2025-05-17,C0132,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,UPI,Delivered
+O00401,2025-12-02,C0033,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Credit Card,Delivered
+O00402,2025-12-13,C0101,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Net Banking,Delivered
+O00403,2025-07-12,C0116,P1010,Backpack,Fashion,3.0,1899,0.1,5127.3,UPI,Delivered
+O00404,2025-08-21,C0125,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,Debit Card,Returned
+O00405,2025-11-22,C0092,P1001,Wireless Mouse,Electronics,1.0,799,0.1,719.1,UPI,Returned
+O00406,2025-04-19,C0127,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Debit Card,Delivered
+O00407,2025-10-23,C0034,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Cash on Delivery,Cancelled
+O00408,2025-02-20,C0118,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,UPI,Delivered
+O00409,2025-01-01,C0110,P1003,USB-C Hub,Electronics,4.0,1599,0.1,5756.4,Credit Card,Delivered
+O00410,2025-02-17,C0093,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Debit Card,Delivered
+O00411,2025-07-22,C0079,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Credit Card,Cancelled
+O00412,2025-04-20,C0123,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,UPI,Delivered
+O00413,2025-12-15,C0114,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,UPI,Delivered
+O00414,2025-12-22,C0034,P1006,Running Shoes,Fashion,1.0,3299,0.1,2969.1,Net Banking,Delivered
+O00415,2025-02-22,C0027,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,Debit Card,Delivered
+O00416,2025-03-10,C0037,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.1,2338.2,UPI,Returned
+O00417,2025-11-29,C0043,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,Net Banking,Delivered
+O00418,2025-11-12,C0114,P1004,Water Bottle,Home & Kitchen,2.0,499,0.1,898.2,Credit Card,Delivered
+O00419,2025-10-29,C0099,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.0,4998.0,Debit Card,Cancelled
+O00420,2025-05-22,C0022,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Credit Card,Returned
+O00421,2025-12-04,C0078,P1010,Backpack,Fashion,3.0,1899,0.0,5697.0,Credit Card,Returned
+O00422,2025-06-01,C0014,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Credit Card,Cancelled
+O00423,2025-09-13,C0019,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Cash on Delivery,Delivered
+O00424,2025-07-18,C0146,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Net Banking,Delivered
+O00425,2025-02-07,C0005,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Cash on Delivery,Delivered
+O00426,2025-01-21,C0016,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Net Banking,Returned
+O00427,2025-12-26,C0103,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,UPI,Returned
+O00428,2025-02-12,C0080,P1009,Office Chair,Furniture,2.0,8999,0.05,17098.1,UPI,Returned
+O00429,2025-06-17,C0101,P1004,Water Bottle,Home & Kitchen,2.0,499,0.15,848.3,Cash on Delivery,Delivered
+O00430,2025-01-30,C0063,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,UPI,Cancelled
+O00431,2025-11-08,C0015,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,Debit Card,Delivered
+O00432,2025-12-26,C0003,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Credit Card,Cancelled
+O00433,2025-07-10,C0033,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,Debit Card,Delivered
+O00434,2025-05-20,C0135,P1001,Wireless Mouse,Electronics,3.0,799,0.1,2157.3,UPI,Delivered
+O00435,2025-08-22,C0131,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Debit Card,Delivered
+O00436,2025-03-22,C0066,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,UPI,Returned
+O00437,2025-01-02,C0012,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.15,4248.3,UPI,Delivered
+O00438,2025-07-16,C0039,P1001,Wireless Mouse,Electronics,4.0,799,0.05,3036.2,Credit Card,Delivered
+O00439,2025-06-14,C0064,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Net Banking,Delivered
+O00440,2025-07-10,C0031,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.15,1104.15,Cash on Delivery,Delivered
+O00441,2025-01-24,C0103,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,UPI,Cancelled
+O00442,2025-02-14,C0142,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,Net Banking,Delivered
+O00443,2025-10-16,C0078,P1006,Running Shoes,Fashion,2.0,3299,0.05,6268.1,Cash on Delivery,Delivered
+O00444,2025-09-10,C0051,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,Cash on Delivery,Delivered
+O00445,2025-01-13,C0060,P1003,USB-C Hub,Electronics,1.0,1599,0.1,1439.1,Cash on Delivery,Delivered
+O00446,2025-12-03,C0097,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Debit Card,Delivered
+O00447,2025-09-09,C0016,P1004,Water Bottle,Home & Kitchen,2.0,499,0.1,898.2,Credit Card,Delivered
+O00448,2025-09-24,C0106,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Debit Card,Cancelled
+O00449,2025-03-10,C0101,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.15,2124.15,UPI,Returned
+O00450,2025-12-06,C0034,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Credit Card,Delivered
+O00451,2025-12-25,C0084,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.1,3507.3,Debit Card,Cancelled
+O00452,2025-04-14,C0035,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Cash on Delivery,Delivered
+O00453,2025-08-19,C0120,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Debit Card,Cancelled
+O00454,2025-08-20,C0079,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,Net Banking,Delivered
+O00455,2025-12-18,C0078,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Cash on Delivery,Delivered
+O00456,2025-02-16,C0064,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,Debit Card,Cancelled
+O00457,2025-05-14,C0045,P1009,Office Chair,Furniture,1.0,8999,0.05,8549.05,UPI,Cancelled
+O00458,2025-08-25,C0027,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Credit Card,Delivered
+O00459,2025-03-08,C0051,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Net Banking,Delivered
+O00460,2025-01-12,C0017,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,Credit Card,Cancelled
+O00461,2025-03-04,C0011,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,Net Banking,Delivered
+O00462,2025-09-12,C0008,P1003,USB-C Hub,Electronics,4.0,1599,0.1,5756.4,Net Banking,Cancelled
+O00463,2025-04-06,C0071,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Debit Card,Cancelled
+O00464,2025-11-14,C0063,P1003,USB-C Hub,Electronics,1.0,1599,0.15,1359.15,Debit Card,Cancelled
+O00465,2025-02-14,C0072,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Net Banking,Delivered
+O00466,2025-05-08,C0140,P1007,Cotton T-Shirt,Fashion,2.0,699,0.15,1188.3,UPI,Cancelled
+O00467,2025-09-06,C0089,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,Cash on Delivery,Returned
+O00468,2025-04-03,C0007,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,Debit Card,Returned
+O00469,2025-01-30,C0121,P1004,Water Bottle,Home & Kitchen,1.0,499,0.05,474.05,Cash on Delivery,Delivered
+O00470,2025-02-21,C0064,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Credit Card,Delivered
+O00471,2025-10-22,C0100,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Debit Card,Delivered
+O00472,2025-06-12,C0092,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,Cash on Delivery,Delivered
+O00473,2025-04-07,C0127,P1006,Running Shoes,Fashion,2.0,3299,0.15,5608.3,Cash on Delivery,Delivered
+O00474,2025-02-16,C0015,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,Credit Card,Returned
+O00475,2025-09-02,C0001,P1004,Water Bottle,Home & Kitchen,1.0,499,0.15,424.15,Debit Card,Returned
+O00476,2025-04-01,C0083,P1004,Water Bottle,Home & Kitchen,2.0,499,0.05,948.1,UPI,Delivered
+O00477,2025-09-27,C0094,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,UPI,Delivered
+O00478,2025-06-04,C0083,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Credit Card,Delivered
+O00479,2025-03-31,C0144,P1007,Cotton T-Shirt,Fashion,4.0,699,0.05,2656.2,Cash on Delivery,Delivered
+O00480,2025-06-07,C0076,P1004,Water Bottle,Home & Kitchen,2.0,499,0.1,898.2,Credit Card,Delivered
+O00481,2025-01-17,C0047,P1001,Wireless Mouse,Electronics,4.0,799,0.15,2716.6,Cash on Delivery,Delivered
+O00482,2025-02-23,C0128,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,Credit Card,Delivered
+O00483,2025-06-13,C0043,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.05,4748.1,UPI,Delivered
+O00484,2025-04-18,C0064,P1008,Notebook Set,Stationery,1.0,299,0.05,284.05,UPI,Delivered
+O00485,2025-01-25,C0099,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Net Banking,Cancelled
+O00486,2025-07-13,C0090,P1003,USB-C Hub,Electronics,4.0,1599,0.1,5756.4,Cash on Delivery,Cancelled
+O00487,2025-11-30,C0058,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,Credit Card,Cancelled
+O00488,2025-01-11,C0082,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.05,2374.05,Debit Card,Delivered
+O00489,2025-07-12,C0042,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,UPI,Returned
+O00490,2025-11-11,C0124,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,UPI,Cancelled
+O00491,2025-01-28,C0026,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,Debit Card,Delivered
+O00492,2025-10-04,C0068,P1004,Water Bottle,Home & Kitchen,4.0,499,0.15,1696.6,Debit Card,Delivered
+O00493,2025-07-21,C0147,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Cash on Delivery,Cancelled
+O00494,2025-01-02,C0110,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,UPI,Delivered
+O00495,2025-02-19,C0007,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Credit Card,Delivered
+O00496,2025-03-01,C0079,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.1,1169.1,Net Banking,Cancelled
+O00497,2025-11-25,C0140,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,Net Banking,Delivered
+O00498,2025-04-06,C0115,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,UPI,Delivered
+O00499,2025-04-26,C0069,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,Cash on Delivery,Delivered
+O00500,2025-12-09,C0089,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Cash on Delivery,Cancelled
+O00501,2025-02-01,C0100,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,Cash on Delivery,Cancelled
+O00502,2025-05-01,C0122,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,Debit Card,Delivered
+O00503,2025-10-20,C0133,P1007,Cotton T-Shirt,Fashion,1.0,699,0.15,594.15,Cash on Delivery,Returned
+O00504,2025-03-30,C0043,P1003,USB-C Hub,Electronics,1.0,1599,0.1,1439.1,Credit Card,Delivered
+O00505,2025-02-10,C0112,P1003,USB-C Hub,Electronics,1.0,1599,0.1,1439.1,Credit Card,Delivered
+O00506,2025-02-04,C0023,P1010,Backpack,Fashion,3.0,1899,0.05,5412.15,Net Banking,Returned
+O00507,2025-09-24,C0118,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,UPI,Returned
+O00508,2025-08-01,C0039,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Credit Card,Returned
+O00509,2025-10-16,C0026,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,Debit Card,Returned
+O00510,2025-07-16,C0125,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,Cash on Delivery,Returned
+O00511,2025-05-22,C0104,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Credit Card,Returned
+O00512,2025-07-22,C0085,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Credit Card,Delivered
+O00513,2025-01-11,C0087,P1008,Notebook Set,Stationery,3.0,299,0.05,852.15,Debit Card,Delivered
+O00514,2025-04-27,C0035,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,Debit Card,Cancelled
+O00515,2025-11-06,C0023,P1006,Running Shoes,Fashion,3.0,3299,0.1,8907.3,Credit Card,Cancelled
+O00516,2025-09-22,C0096,P1004,Water Bottle,Home & Kitchen,4.0,499,0.1,1796.4,UPI,Returned
+O00517,2025-12-30,C0130,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,Net Banking,Delivered
+O00518,2025-04-09,C0052,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,UPI,Delivered
+O00519,2025-07-04,C0051,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,Debit Card,Delivered
+O00520,2025-12-15,C0008,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Credit Card,Delivered
+O00521,2025-08-31,C0142,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Debit Card,Delivered
+O00522,2025-05-26,C0008,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Net Banking,Delivered
+O00523,2025-11-28,C0058,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Credit Card,Delivered
+O00524,2025-08-31,C0034,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Credit Card,Returned
+O00525,2025-11-08,C0079,P1001,Wireless Mouse,Electronics,2.0,799,0.05,1518.1,Debit Card,Cancelled
+O00526,2025-05-10,C0056,P1007,Cotton T-Shirt,Fashion,3.0,699,0.1,1887.3,Net Banking,Delivered
+O00527,2025-02-22,C0002,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,Cash on Delivery,Delivered
+O00528,2025-12-17,C0028,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Net Banking,Delivered
+O00529,2025-05-22,C0067,P1006,Running Shoes,Fashion,3.0,3299,0.05,9402.15,Debit Card,Delivered
+O00530,2025-11-04,C0104,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Debit Card,Delivered
+O00531,2025-05-13,C0108,P1001,Wireless Mouse,Electronics,4.0,799,0.05,3036.2,Net Banking,Cancelled
+O00532,2025-04-24,C0137,P1001,Wireless Mouse,Electronics,2.0,799,0.05,1518.1,Net Banking,Delivered
+O00533,2025-12-03,C0143,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Credit Card,Delivered
+O00534,2025-05-13,C0144,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,Credit Card,Delivered
+O00535,2025-04-25,C0079,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.05,4748.1,Net Banking,Delivered
+O00536,2025-05-31,C0119,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,UPI,Cancelled
+O00537,2025-04-10,C0129,P1001,Wireless Mouse,Electronics,1.0,799,0.1,719.1,UPI,Cancelled
+O00538,2025-01-28,C0039,P1009,Office Chair,Furniture,3.0,8999,0.1,24297.3,Credit Card,Delivered
+O00539,2025-08-23,C0037,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,Debit Card,Delivered
+O00540,2025-11-20,C0046,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.05,9496.2,Debit Card,Delivered
+O00541,2025-04-18,C0044,P1001,Wireless Mouse,Electronics,4.0,799,0.05,3036.2,Cash on Delivery,Delivered
+O00542,2025-11-11,C0112,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Net Banking,Cancelled
+O00543,2025-01-03,C0010,P1007,Cotton T-Shirt,Fashion,4.0,699,0.1,2516.4,Cash on Delivery,Delivered
+O00544,2025-09-29,C0049,P1006,Running Shoes,Fashion,1.0,3299,0.05,3134.05,UPI,Delivered
+O00545,2025-06-09,C0034,P1004,Water Bottle,Home & Kitchen,2.0,499,0.05,948.1,UPI,Cancelled
+O00546,2025-02-03,C0012,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Debit Card,Delivered
+O00547,2025-12-18,C0035,P1008,Notebook Set,Stationery,3.0,299,0.1,807.3,Debit Card,Cancelled
+O00548,2025-07-26,C0005,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Credit Card,Delivered
+O00549,2025-10-29,C0130,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Credit Card,Delivered
+O00550,2025-11-24,C0066,P1006,Running Shoes,Fashion,1.0,3299,0.1,2969.1,Cash on Delivery,Returned
+O00551,2025-12-01,C0006,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,UPI,Delivered
+O00552,2025-03-05,C0141,P1007,Cotton T-Shirt,Fashion,4.0,699,0.1,2516.4,Debit Card,Cancelled
+O00553,2025-06-04,C0108,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,UPI,Returned
+O00554,2025-02-23,C0131,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.1,2338.2,Cash on Delivery,Delivered
+O00555,2025-09-12,C0051,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Cash on Delivery,Delivered
+O00556,2025-12-27,C0105,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Debit Card,Delivered
+O00557,2025-12-19,C0124,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,Debit Card,Delivered
+O00558,2025-02-26,C0147,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,Net Banking,Delivered
+O00559,2025-05-12,C0060,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Net Banking,Delivered
+O00560,2025-02-21,C0045,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,UPI,Delivered
+O00561,2025-03-01,C0025,P1006,Running Shoes,Fashion,3.0,3299,0.1,8907.3,UPI,Delivered
+O00562,2025-07-03,C0113,P1003,USB-C Hub,Electronics,2.0,1599,0.05,3038.1,Cash on Delivery,Delivered
+O00563,2025-04-04,C0030,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.05,7122.15,Net Banking,Cancelled
+O00564,2025-12-20,C0123,P1008,Notebook Set,Stationery,3.0,299,0.1,807.3,Net Banking,Delivered
+O00565,2025-03-23,C0027,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.0,4998.0,Net Banking,Returned
+O00566,2025-11-09,C0098,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Debit Card,Returned
+O00567,2025-09-07,C0029,P1001,Wireless Mouse,Electronics,2.0,799,0.1,1438.2,Net Banking,Cancelled
+O00568,2025-12-02,C0081,P1001,Wireless Mouse,Electronics,1.0,799,0.05,759.05,UPI,Returned
+O00569,2025-09-23,C0134,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,Cash on Delivery,Delivered
+O00570,2025-06-27,C0099,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Credit Card,Returned
+O00571,2025-11-26,C0041,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,Cash on Delivery,Cancelled
+O00572,2025-09-09,C0083,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Credit Card,Delivered
+O00573,2025-04-25,C0141,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.15,1104.15,Net Banking,Cancelled
+O00574,2025-08-16,C0147,P1004,Water Bottle,Home & Kitchen,1.0,499,0.1,449.1,Net Banking,Delivered
+O00575,2025-03-02,C0128,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,UPI,Delivered
+O00576,2025-10-13,C0141,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,UPI,Delivered
+O00577,2025-10-15,C0053,P1010,Backpack,Fashion,3.0,1899,0.15,4842.45,Net Banking,Delivered
+O00578,2025-08-21,C0085,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Cash on Delivery,Returned
+O00579,2025-08-20,C0030,P1010,Backpack,Fashion,4.0,1899,0.05,7216.2,UPI,Delivered
+O00580,2025-11-21,C0075,P1001,Wireless Mouse,Electronics,3.0,799,0.05,2277.15,Cash on Delivery,Returned
+O00581,2025-03-26,C0127,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Credit Card,Cancelled
+O00582,2025-04-11,C0049,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,UPI,Cancelled
+O00583,2025-06-23,C0028,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,Net Banking,Delivered
+O00584,2025-08-23,C0130,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Credit Card,Cancelled
+O00585,2025-08-10,C0150,P1001,Wireless Mouse,Electronics,1.0,799,0.15,679.15,Net Banking,Returned
+O00586,2025-02-23,C0100,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Cash on Delivery,Returned
+O00587,2025-11-08,C0064,P1006,Running Shoes,Fashion,4.0,3299,0.1,11876.4,Debit Card,Cancelled
+O00588,2025-03-10,C0036,P1006,Running Shoes,Fashion,3.0,3299,0.1,8907.3,Net Banking,Returned
+O00589,2025-06-10,C0142,P1009,Office Chair,Furniture,3.0,8999,0.15,22947.45,Credit Card,Delivered
+O00590,2025-12-11,C0034,P1004,Water Bottle,Home & Kitchen,3.0,499,0.05,1422.15,Credit Card,Returned
+O00591,2025-06-30,C0144,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Net Banking,Returned
+O00592,2025-05-27,C0109,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,UPI,Returned
+O00593,2025-03-16,C0014,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.1,2249.1,UPI,Delivered
+O00594,2025-12-16,C0065,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Credit Card,Delivered
+O00595,2025-01-17,C0092,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.15,2208.3,Net Banking,Delivered
+O00596,2025-07-19,C0061,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,Cash on Delivery,Delivered
+O00597,2025-08-02,C0081,P1001,Wireless Mouse,Electronics,4.0,799,0.1,2876.4,Cash on Delivery,Delivered
+O00598,2025-11-14,C0114,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Credit Card,Delivered
+O00599,2025-05-31,C0115,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Credit Card,Delivered
+O00600,2025-03-03,C0097,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,UPI,Cancelled
+O00601,2025-03-24,C0150,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Debit Card,Delivered
+O00602,2025-01-21,C0040,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Debit Card,Returned
+O00603,2025-10-21,C0141,P1001,Wireless Mouse,Electronics,3.0,799,0.1,2157.3,Debit Card,Delivered
+O00604,2025-09-24,C0018,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Cash on Delivery,Delivered
+O00605,2025-06-28,C0057,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Credit Card,Delivered
+O00606,2025-04-22,C0136,P1006,Running Shoes,Fashion,3.0,3299,0.05,9402.15,Net Banking,Returned
+O00607,2025-08-17,C0062,P1001,Wireless Mouse,Electronics,1.0,799,0.05,759.05,Cash on Delivery,Returned
+O00608,2025-07-15,C0030,P1004,Water Bottle,Home & Kitchen,1.0,499,0.05,474.05,Net Banking,Delivered
+O00609,2025-09-22,C0096,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Cash on Delivery,Returned
+O00610,2025-06-01,C0050,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Debit Card,Returned
+O00611,2025-10-03,C0137,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,UPI,Delivered
+O00612,2025-02-23,C0053,P1004,Water Bottle,Home & Kitchen,2.0,499,0.1,898.2,Cash on Delivery,Cancelled
+O00613,2025-08-24,C0085,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.0,4998.0,UPI,Delivered
+O00614,2025-05-09,C0143,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,UPI,Returned
+O00615,2025-07-18,C0116,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Net Banking,Cancelled
+O00616,2025-12-11,C0031,P1006,Running Shoes,Fashion,1.0,3299,0.1,2969.1,Cash on Delivery,Delivered
+O00617,2025-01-24,C0019,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,Debit Card,Returned
+O00618,2025-11-07,C0023,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.05,7122.15,Debit Card,Cancelled
+O00619,2025-08-31,C0041,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Cash on Delivery,Delivered
+O00620,2025-06-01,C0037,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Debit Card,Delivered
+O00621,2025-01-22,C0002,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,Cash on Delivery,Returned
+O00622,2025-04-18,C0089,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Credit Card,Cancelled
+O00623,2025-04-05,C0057,P1009,Office Chair,Furniture,2.0,8999,0.0,17998.0,Cash on Delivery,Delivered
+O00624,2025-12-10,C0146,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,UPI,Returned
+O00625,2025-12-10,C0018,P1008,Notebook Set,Stationery,1.0,299,0.05,284.05,Debit Card,Delivered
+O00626,2025-07-02,C0033,P1004,Water Bottle,Home & Kitchen,4.0,499,0.05,1896.2,Credit Card,Delivered
+O00627,2025-06-12,C0125,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Net Banking,Delivered
+O00628,2025-03-20,C0145,P1010,Backpack,Fashion,3.0,1899,0.15,4842.45,Cash on Delivery,Delivered
+O00629,2025-01-03,C0081,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,Credit Card,Delivered
+O00630,2025-03-10,C0085,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,Net Banking,Cancelled
+O00631,2025-09-07,C0142,P1008,Notebook Set,Stationery,3.0,299,0.05,852.15,UPI,Delivered
+O00632,2025-03-13,C0138,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,Credit Card,Delivered
+O00633,2025-09-17,C0008,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Cash on Delivery,Returned
+O00634,2025-10-10,C0067,P1007,Cotton T-Shirt,Fashion,2.0,699,0.0,1398.0,Cash on Delivery,Returned
+O00635,2025-07-20,C0058,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,Cash on Delivery,Delivered
+O00636,2025-09-19,C0024,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Net Banking,Delivered
+O00637,2025-11-11,C0043,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Cash on Delivery,Delivered
+O00638,2025-10-17,C0145,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Credit Card,Cancelled
+O00639,2025-09-07,C0060,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,UPI,Delivered
+O00640,2025-12-09,C0053,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Cash on Delivery,Delivered
+O00641,2025-01-24,C0011,P1007,Cotton T-Shirt,Fashion,4.0,699,0.1,2516.4,Debit Card,Delivered
+O00642,2025-10-24,C0140,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Cash on Delivery,Delivered
+O00643,2025-10-28,C0020,P1007,Cotton T-Shirt,Fashion,4.0,699,0.05,2656.2,Cash on Delivery,Delivered
+O00644,2025-07-27,C0091,P1007,Cotton T-Shirt,Fashion,2.0,699,0.15,1188.3,Debit Card,Cancelled
+O00645,2025-03-13,C0113,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,Credit Card,Delivered
+O00646,2025-03-18,C0048,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,Credit Card,Delivered
+O00647,2025-08-01,C0085,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,UPI,Cancelled
+O00648,2025-10-30,C0042,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Net Banking,Delivered
+O00649,2025-10-21,C0042,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Credit Card,Returned
+O00650,2025-03-27,C0067,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,Credit Card,Returned
+O00651,2025-02-13,C0056,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Net Banking,Returned
+O00652,2025-04-23,C0106,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Cash on Delivery,Delivered
+O00653,2025-12-04,C0131,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,Debit Card,Delivered
+O00654,2025-10-30,C0018,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,Credit Card,Cancelled
+O00655,2025-01-09,C0052,P1007,Cotton T-Shirt,Fashion,2.0,699,0.0,1398.0,Cash on Delivery,Returned
+O00656,2025-02-19,C0046,P1007,Cotton T-Shirt,Fashion,2.0,699,0.15,1188.3,Net Banking,Returned
+O00657,2025-09-15,C0031,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,UPI,Cancelled
+O00658,2025-09-25,C0108,P1003,USB-C Hub,Electronics,1.0,1599,0.1,1439.1,Debit Card,Delivered
+O00659,2025-09-04,C0098,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Debit Card,Returned
+O00660,2025-03-10,C0066,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Net Banking,Delivered
+O00661,2025-10-06,C0105,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Debit Card,Delivered
+O00662,2025-09-25,C0031,P1001,Wireless Mouse,Electronics,1.0,799,0.15,679.15,Cash on Delivery,Delivered
+O00663,2025-07-29,C0093,P1007,Cotton T-Shirt,Fashion,2.0,699,0.05,1328.1,UPI,Delivered
+O00664,2025-10-02,C0109,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,Cash on Delivery,Delivered
+O00665,2025-04-15,C0106,P1010,Backpack,Fashion,3.0,1899,0.1,5127.3,Cash on Delivery,Returned
+O00666,2025-10-14,C0143,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,Net Banking,Delivered
+O00667,2025-03-12,C0031,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.1,3507.3,Credit Card,Cancelled
+O00668,2025-09-18,C0103,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Debit Card,Returned
+O00669,2025-07-19,C0002,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,UPI,Delivered
+O00670,2025-02-02,C0068,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Credit Card,Delivered
+O00671,2025-07-25,C0134,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.1,2249.1,Debit Card,Returned
+O00672,2025-08-13,C0003,P1001,Wireless Mouse,Electronics,2.0,799,0.1,1438.2,Credit Card,Returned
+O00673,2025-11-03,C0131,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Cash on Delivery,Delivered
+O00674,2025-07-04,C0062,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,UPI,Delivered
+O00675,2025-06-30,C0102,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.1,6747.3,Net Banking,Returned
+O00676,2025-02-16,C0141,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Debit Card,Returned
+O00677,2025-05-22,C0058,P1010,Backpack,Fashion,3.0,1899,0.05,5412.15,Cash on Delivery,Delivered
+O00678,2025-01-03,C0067,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Credit Card,Cancelled
+O00679,2025-02-07,C0129,P1009,Office Chair,Furniture,1.0,8999,0.15,7649.15,Debit Card,Delivered
+O00680,2025-10-22,C0065,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Net Banking,Cancelled
+O00681,2025-06-23,C0118,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Net Banking,Returned
+O00682,2025-05-13,C0018,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,Net Banking,Delivered
+O00683,2025-06-30,C0133,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Cash on Delivery,Delivered
+O00684,2025-02-17,C0103,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Debit Card,Delivered
+O00685,2025-06-10,C0091,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Credit Card,Returned
+O00686,2025-09-13,C0052,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Credit Card,Delivered
+O00687,2025-04-14,C0064,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Cash on Delivery,Delivered
+O00688,2025-02-10,C0127,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Cash on Delivery,Delivered
+O00689,2025-07-10,C0081,P1009,Office Chair,Furniture,1.0,8999,0.1,8099.1,Net Banking,Returned
+O00690,2025-09-19,C0072,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,Net Banking,Delivered
+O00691,2025-09-27,C0109,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Net Banking,Returned
+O00692,2025-12-18,C0045,P1001,Wireless Mouse,Electronics,3.0,799,0.1,2157.3,Net Banking,Delivered
+O00693,2025-12-19,C0003,P1009,Office Chair,Furniture,4.0,8999,0.05,34196.2,UPI,Delivered
+O00694,2025-07-05,C0067,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Credit Card,Returned
+O00695,2025-08-30,C0088,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Debit Card,Delivered
+O00696,2025-08-03,C0096,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Debit Card,Cancelled
+O00697,2025-10-20,C0034,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,Cash on Delivery,Delivered
+O00698,2025-10-12,C0111,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.0,7497.0,Net Banking,Delivered
+O00699,2025-01-05,C0046,P1003,USB-C Hub,Electronics,2.0,1599,0.1,2878.2,Net Banking,Cancelled
+O00700,2025-06-03,C0065,P1003,USB-C Hub,Electronics,3.0,1599,0.1,4317.3,Cash on Delivery,Returned
+O00701,2025-12-20,C0042,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,UPI,Delivered
+O00702,2025-08-19,C0086,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,Debit Card,Delivered
+O00703,2025-01-11,C0106,P1006,Running Shoes,Fashion,3.0,3299,0.05,9402.15,UPI,Delivered
+O00704,2025-10-22,C0138,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,Credit Card,Delivered
+O00705,2025-09-07,C0115,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,UPI,Cancelled
+O00706,2025-11-20,C0038,P1010,Backpack,Fashion,3.0,1899,0.1,5127.3,Credit Card,Delivered
+O00707,2025-02-10,C0042,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Debit Card,Delivered
+O00708,2025-12-30,C0069,P1006,Running Shoes,Fashion,3.0,3299,0.05,9402.15,Cash on Delivery,Cancelled
+O00709,2025-10-28,C0134,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.05,4936.2,Net Banking,Cancelled
+O00710,2025-03-06,C0061,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Debit Card,Delivered
+O00711,2025-02-22,C0025,P1004,Water Bottle,Home & Kitchen,2.0,499,0.1,898.2,UPI,Cancelled
+O00712,2025-07-23,C0135,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,UPI,Delivered
+O00713,2025-12-02,C0100,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Debit Card,Delivered
+O00714,2025-11-17,C0033,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Credit Card,Returned
+O00715,2025-12-06,C0092,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Debit Card,Cancelled
+O00716,2025-08-16,C0035,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,Cash on Delivery,Delivered
+O00717,2025-08-11,C0135,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,Cash on Delivery,Delivered
+O00718,2025-04-27,C0023,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,Net Banking,Delivered
+O00719,2025-03-21,C0078,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,UPI,Delivered
+O00720,2025-05-27,C0121,P1009,Office Chair,Furniture,2.0,8999,0.05,17098.1,Cash on Delivery,Delivered
+O00721,2025-01-05,C0111,P1008,Notebook Set,Stationery,4.0,299,0.05,1136.2,Debit Card,Returned
+O00722,2025-07-11,C0049,P1004,Water Bottle,Home & Kitchen,1.0,499,0.15,424.15,Net Banking,Returned
+O00723,2025-03-25,C0100,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Net Banking,Delivered
+O00724,2025-11-17,C0062,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.1,1169.1,Cash on Delivery,Returned
+O00725,2025-05-18,C0106,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Credit Card,Delivered
+O00726,2025-02-26,C0117,P1003,USB-C Hub,Electronics,2.0,1599,0.05,3038.1,Cash on Delivery,Cancelled
+O00727,2025-06-14,C0005,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,Credit Card,Delivered
+O00728,2025-02-22,C0073,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Debit Card,Delivered
+O00729,2025-02-16,C0039,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,UPI,Cancelled
+O00730,2025-06-09,C0128,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Debit Card,Cancelled
+O00731,2025-03-16,C0015,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Debit Card,Cancelled
+O00732,2025-04-09,C0065,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,Net Banking,Delivered
+O00733,2025-08-15,C0064,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.1,4498.2,UPI,Delivered
+O00734,2025-12-07,C0054,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,Net Banking,Cancelled
+O00735,2025-11-19,C0011,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Cash on Delivery,Returned
+O00736,2025-11-23,C0077,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.1,6747.3,Credit Card,Delivered
+O00737,2025-05-01,C0112,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,Debit Card,Delivered
+O00738,2025-03-03,C0102,P1003,USB-C Hub,Electronics,3.0,1599,0.15,4077.45,Credit Card,Delivered
+O00739,2025-03-21,C0096,P1001,Wireless Mouse,Electronics,4.0,799,0.15,2716.6,UPI,Delivered
+O00740,2025-12-18,C0087,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,UPI,Delivered
+O00741,2025-02-24,C0033,P1006,Running Shoes,Fashion,2.0,3299,0.15,5608.3,Net Banking,Delivered
+O00742,2025-04-09,C0006,P1006,Running Shoes,Fashion,3.0,3299,0.1,8907.3,Net Banking,Delivered
+O00743,2025-09-06,C0113,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Cash on Delivery,Delivered
+O00744,2025-10-18,C0048,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Cash on Delivery,Delivered
+O00745,2025-11-03,C0142,P1006,Running Shoes,Fashion,4.0,3299,0.05,12536.2,Credit Card,Delivered
+O00746,2025-06-01,C0068,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Cash on Delivery,Delivered
+O00747,2025-07-14,C0048,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,UPI,Returned
+O00748,2025-02-02,C0138,P1006,Running Shoes,Fashion,2.0,3299,0.05,6268.1,Net Banking,Delivered
+O00749,2025-03-20,C0073,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,Debit Card,Cancelled
+O00750,2025-09-25,C0018,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,UPI,Delivered
+O00751,2025-02-24,C0125,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Credit Card,Delivered
+O00752,2025-09-27,C0066,P1001,Wireless Mouse,Electronics,4.0,799,0.1,2876.4,UPI,Delivered
+O00753,2025-04-17,C0126,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,UPI,Cancelled
+O00754,2025-08-01,C0095,P1001,Wireless Mouse,Electronics,3.0,799,0.15,2037.45,UPI,Returned
+O00755,2025-06-05,C0020,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Credit Card,Returned
+O00756,2025-09-30,C0099,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.0,2499.0,Credit Card,Delivered
+O00757,2025-11-17,C0046,P1009,Office Chair,Furniture,2.0,8999,0.15,15298.3,Cash on Delivery,Returned
+O00758,2025-07-03,C0118,P1007,Cotton T-Shirt,Fashion,1.0,699,0.15,594.15,Net Banking,Delivered
+O00759,2025-07-25,C0130,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,Debit Card,Delivered
+O00760,2025-06-11,C0141,P1009,Office Chair,Furniture,4.0,8999,0.05,34196.2,Debit Card,Delivered
+O00761,2025-11-08,C0062,P1007,Cotton T-Shirt,Fashion,4.0,699,0.05,2656.2,Cash on Delivery,Returned
+O00762,2025-05-11,C0093,P1004,Water Bottle,Home & Kitchen,4.0,499,0.15,1696.6,Net Banking,Cancelled
+O00763,2025-05-26,C0005,P1007,Cotton T-Shirt,Fashion,1.0,699,0.0,699.0,Cash on Delivery,Delivered
+O00764,2025-04-24,C0055,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.05,1234.05,Debit Card,Delivered
+O00765,2025-01-20,C0118,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,Debit Card,Delivered
+O00766,2025-10-26,C0064,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,Credit Card,Delivered
+O00767,2025-07-24,C0146,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.15,1104.15,Credit Card,Delivered
+O00768,2025-09-07,C0148,P1006,Running Shoes,Fashion,4.0,3299,0.0,13196.0,UPI,Returned
+O00769,2025-07-15,C0021,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.15,1104.15,UPI,Delivered
+O00770,2025-03-03,C0059,P1006,Running Shoes,Fashion,4.0,3299,0.1,11876.4,Cash on Delivery,Delivered
+O00771,2025-09-26,C0011,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Debit Card,Returned
+O00772,2025-09-15,C0057,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,Credit Card,Delivered
+O00773,2025-10-22,C0130,P1007,Cotton T-Shirt,Fashion,4.0,699,0.15,2376.6,UPI,Delivered
+O00774,2025-03-17,C0034,P1007,Cotton T-Shirt,Fashion,3.0,699,0.1,1887.3,Debit Card,Delivered
+O00775,2025-07-24,C0068,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,UPI,Cancelled
+O00776,2025-03-11,C0124,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Cash on Delivery,Delivered
+O00777,2025-04-11,C0144,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Cash on Delivery,Returned
+O00778,2025-05-17,C0111,P1004,Water Bottle,Home & Kitchen,2.0,499,0.0,998.0,Debit Card,Returned
+O00779,2025-08-05,C0094,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.1,2249.1,Debit Card,Delivered
+O00780,2025-12-02,C0007,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,Debit Card,Delivered
+O00781,2025-03-16,C0113,P1006,Running Shoes,Fashion,4.0,3299,0.15,11216.6,UPI,Delivered
+O00782,2025-02-13,C0029,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,UPI,Delivered
+O00783,2025-01-08,C0088,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,UPI,Delivered
+O00784,2025-06-19,C0054,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Cash on Delivery,Delivered
+O00785,2025-09-05,C0037,P1004,Water Bottle,Home & Kitchen,3.0,499,0.15,1272.45,UPI,Cancelled
+O00786,2025-03-29,C0016,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,Debit Card,Delivered
+O00787,2025-08-27,C0003,P1010,Backpack,Fashion,3.0,1899,0.0,5697.0,UPI,Cancelled
+O00788,2025-01-10,C0075,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Net Banking,Delivered
+O00789,2025-09-06,C0137,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,UPI,Delivered
+O00790,2025-12-31,C0006,P1004,Water Bottle,Home & Kitchen,4.0,499,0.15,1696.6,UPI,Delivered
+O00791,2025-09-08,C0101,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Credit Card,Delivered
+O00792,2025-11-17,C0078,P1006,Running Shoes,Fashion,3.0,3299,0.05,9402.15,Credit Card,Returned
+O00793,2025-07-18,C0008,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.05,1234.05,Cash on Delivery,Delivered
+O00794,2025-07-21,C0036,P1004,Water Bottle,Home & Kitchen,2.0,499,0.05,948.1,UPI,Cancelled
+O00795,2025-05-04,C0147,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Credit Card,Cancelled
+O00796,2025-10-05,C0034,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.1,3507.3,Credit Card,Delivered
+O00797,2025-06-08,C0135,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Credit Card,Cancelled
+O00798,2025-02-04,C0143,P1003,USB-C Hub,Electronics,2.0,1599,0.05,3038.1,Cash on Delivery,Delivered
+O00799,2025-01-16,C0082,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Net Banking,Cancelled
+O00800,2025-03-19,C0049,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.05,4936.2,UPI,Delivered
+O00801,2025-11-12,C0069,P1003,USB-C Hub,Electronics,1.0,1599,0.15,1359.15,Cash on Delivery,Returned
+O00802,2025-04-29,C0060,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,UPI,Delivered
+O00803,2025-09-15,C0121,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,Debit Card,Delivered
+O00804,2025-03-12,C0042,P1007,Cotton T-Shirt,Fashion,4.0,699,0.1,2516.4,Credit Card,Delivered
+O00805,2025-05-19,C0106,P1001,Wireless Mouse,Electronics,4.0,799,0.0,3196.0,Credit Card,Delivered
+O00806,2025-08-13,C0126,P1004,Water Bottle,Home & Kitchen,1.0,499,0.0,499.0,Debit Card,Cancelled
+O00807,2025-01-22,C0098,P1004,Water Bottle,Home & Kitchen,4.0,499,0.1,1796.4,Debit Card,Cancelled
+O00808,2025-02-25,C0116,P1010,Backpack,Fashion,1.0,1899,0.15,1614.15,Net Banking,Delivered
+O00809,2025-10-13,C0100,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,Cash on Delivery,Delivered
+O00810,2025-07-23,C0078,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Debit Card,Cancelled
+O00811,2025-11-10,C0014,P1003,USB-C Hub,Electronics,4.0,1599,0.05,6076.2,Cash on Delivery,Delivered
+O00812,2025-09-14,C0029,P1008,Notebook Set,Stationery,4.0,299,0.0,1196.0,Credit Card,Returned
+O00813,2025-07-31,C0083,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Net Banking,Delivered
+O00814,2025-12-31,C0052,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Net Banking,Delivered
+O00815,2025-03-05,C0024,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,UPI,Cancelled
+O00816,2025-12-29,C0099,P1006,Running Shoes,Fashion,1.0,3299,0.15,2804.15,Cash on Delivery,Returned
+O00817,2025-07-14,C0012,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Credit Card,Delivered
+O00818,2025-03-16,C0046,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,UPI,Cancelled
+O00819,2025-05-28,C0047,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.1,3507.3,UPI,Delivered
+O00820,2025-05-10,C0004,P1004,Water Bottle,Home & Kitchen,1.0,499,0.15,424.15,Net Banking,Cancelled
+O00821,2025-09-10,C0061,P1008,Notebook Set,Stationery,1.0,299,0.15,254.15,Credit Card,Returned
+O00822,2025-08-15,C0021,P1008,Notebook Set,Stationery,4.0,299,0.1,1076.4,Cash on Delivery,Returned
+O00823,2025-05-23,C0143,P1001,Wireless Mouse,Electronics,2.0,799,0.15,1358.3,Credit Card,Delivered
+O00824,2025-12-01,C0090,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,UPI,Delivered
+O00825,2025-02-14,C0013,P1001,Wireless Mouse,Electronics,3.0,799,0.05,2277.15,UPI,Cancelled
+O00826,2025-11-09,C0147,P1003,USB-C Hub,Electronics,2.0,1599,0.05,3038.1,Cash on Delivery,Delivered
+O00827,2025-02-17,C0077,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,Debit Card,Delivered
+O00828,2025-10-09,C0017,P1007,Cotton T-Shirt,Fashion,1.0,699,0.1,629.1,Debit Card,Cancelled
+O00829,2025-06-18,C0135,P1003,USB-C Hub,Electronics,1.0,1599,0.05,1519.05,Net Banking,Returned
+O00830,2025-01-30,C0028,P1004,Water Bottle,Home & Kitchen,2.0,499,0.15,848.3,Cash on Delivery,Returned
+O00831,2025-12-28,C0074,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,Net Banking,Returned
+O00832,2025-10-22,C0091,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,Credit Card,Returned
+O00833,2025-11-20,C0128,P1010,Backpack,Fashion,4.0,1899,0.15,6456.6,Net Banking,Delivered
+O00834,2025-04-10,C0001,P1010,Backpack,Fashion,2.0,1899,0.05,3608.1,UPI,Delivered
+O00835,2025-11-12,C0107,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Net Banking,Delivered
+O00836,2025-11-23,C0055,P1006,Running Shoes,Fashion,3.0,3299,0.15,8412.45,UPI,Delivered
+O00837,2025-06-07,C0077,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Cash on Delivery,Returned
+O00838,2025-12-18,C0086,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Debit Card,Cancelled
+O00839,2025-04-10,C0085,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,Debit Card,Cancelled
+O00840,2025-09-04,C0040,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Net Banking,Returned
+O00841,2025-01-29,C0134,P1006,Running Shoes,Fashion,4.0,3299,0.1,11876.4,Debit Card,Returned
+O00842,2025-10-23,C0085,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Debit Card,Delivered
+O00843,2025-06-23,C0097,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Cash on Delivery,Delivered
+O00844,2025-11-01,C0030,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Debit Card,Delivered
+O00845,2025-02-14,C0128,P1001,Wireless Mouse,Electronics,3.0,799,0.1,2157.3,Credit Card,Delivered
+O00846,2025-09-26,C0078,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,Credit Card,Delivered
+O00847,2025-02-17,C0114,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Cash on Delivery,Delivered
+O00848,2025-06-24,C0124,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Cash on Delivery,Delivered
+O00849,2025-09-22,C0034,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Credit Card,Delivered
+O00850,2025-03-01,C0002,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Debit Card,Delivered
+O00851,2025-08-28,C0012,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,UPI,Returned
+O00852,2025-06-09,C0054,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.15,1104.15,Debit Card,Delivered
+O00853,2025-09-30,C0082,P1004,Water Bottle,Home & Kitchen,3.0,499,0.05,1422.15,Net Banking,Delivered
+O00854,2025-05-21,C0030,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,UPI,Returned
+O00855,2025-10-05,C0090,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Cash on Delivery,Delivered
+O00856,2025-10-21,C0063,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.05,2468.1,Credit Card,Delivered
+O00857,2025-08-16,C0013,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Credit Card,Delivered
+O00858,2025-07-16,C0014,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,UPI,Cancelled
+O00859,2025-10-31,C0115,P1007,Cotton T-Shirt,Fashion,2.0,699,0.15,1188.3,Cash on Delivery,Delivered
+O00860,2025-12-10,C0137,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,UPI,Cancelled
+O00861,2025-12-24,C0120,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,UPI,Cancelled
+O00862,2025-04-29,C0058,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,Credit Card,Returned
+O00863,2025-04-04,C0085,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.1,3507.3,Debit Card,Cancelled
+O00864,2025-09-01,C0029,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Debit Card,Cancelled
+O00865,2025-06-28,C0148,P1008,Notebook Set,Stationery,2.0,299,0.05,568.1,Credit Card,Returned
+O00866,2025-06-16,C0143,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,UPI,Delivered
+O00867,2025-10-30,C0106,P1009,Office Chair,Furniture,4.0,8999,0.1,32396.4,Credit Card,Returned
+O00868,2025-07-16,C0017,P1004,Water Bottle,Home & Kitchen,2.0,499,0.1,898.2,Debit Card,Delivered
+O00869,2025-10-18,C0088,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Cash on Delivery,Delivered
+O00870,2025-09-07,C0030,P1003,USB-C Hub,Electronics,1.0,1599,0.15,1359.15,Cash on Delivery,Returned
+O00871,2025-02-19,C0114,P1008,Notebook Set,Stationery,3.0,299,0.15,762.45,Credit Card,Delivered
+O00872,2025-02-25,C0098,P1007,Cotton T-Shirt,Fashion,1.0,699,0.15,594.15,Debit Card,Cancelled
+O00873,2025-03-13,C0149,P1001,Wireless Mouse,Electronics,1.0,799,0.0,799.0,UPI,Delivered
+O00874,2025-05-30,C0100,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Cash on Delivery,Returned
+O00875,2025-12-15,C0082,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Debit Card,Returned
+O00876,2025-02-15,C0150,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.05,4936.2,UPI,Returned
+O00877,2025-05-31,C0016,P1009,Office Chair,Furniture,4.0,8999,0.0,35996.0,Debit Card,Returned
+O00878,2025-07-03,C0029,P1001,Wireless Mouse,Electronics,1.0,799,0.15,679.15,Debit Card,Delivered
+O00879,2025-07-21,C0082,P1004,Water Bottle,Home & Kitchen,4.0,499,0.15,1696.6,Net Banking,Cancelled
+O00880,2025-04-19,C0045,P1007,Cotton T-Shirt,Fashion,4.0,699,0.15,2376.6,Net Banking,Delivered
+O00881,2025-08-02,C0040,P1004,Water Bottle,Home & Kitchen,4.0,499,0.05,1896.2,Debit Card,Delivered
+O00882,2025-11-28,C0005,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Credit Card,Cancelled
+O00883,2025-03-12,C0107,P1007,Cotton T-Shirt,Fashion,2.0,699,0.0,1398.0,Net Banking,Returned
+O00884,2025-09-18,C0109,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Cash on Delivery,Cancelled
+O00885,2025-04-06,C0109,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Cash on Delivery,Delivered
+O00886,2025-12-31,C0129,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Debit Card,Cancelled
+O00887,2025-01-20,C0146,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Net Banking,Delivered
+O00888,2025-03-14,C0135,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.0,9996.0,Debit Card,Cancelled
+O00889,2025-11-09,C0023,P1009,Office Chair,Furniture,1.0,8999,0.15,7649.15,Credit Card,Cancelled
+O00890,2025-01-28,C0088,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Cash on Delivery,Delivered
+O00891,2025-08-29,C0147,P1008,Notebook Set,Stationery,4.0,299,0.15,1016.6,Debit Card,Cancelled
+O00892,2025-03-27,C0010,P1006,Running Shoes,Fashion,3.0,3299,0.05,9402.15,Cash on Delivery,Delivered
+O00893,2025-11-19,C0122,P1010,Backpack,Fashion,3.0,1899,0.0,5697.0,Cash on Delivery,Delivered
+O00894,2025-11-16,C0007,P1010,Backpack,Fashion,1.0,1899,0.05,1804.05,Debit Card,Cancelled
+O00895,2025-02-09,C0072,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.15,4248.3,Debit Card,Delivered
+O00896,2025-05-12,C0004,P1010,Backpack,Fashion,3.0,1899,0.05,5412.15,UPI,Returned
+O00897,2025-07-09,C0045,P1003,USB-C Hub,Electronics,2.0,1599,0.1,2878.2,Debit Card,Delivered
+O00898,2025-01-17,C0088,P1008,Notebook Set,Stationery,2.0,299,0.15,508.3,UPI,Delivered
+O00899,2025-07-31,C0099,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Credit Card,Cancelled
+O00900,2025-06-26,C0014,P1003,USB-C Hub,Electronics,2.0,1599,0.15,2718.3,Debit Card,Delivered
+O00901,2025-07-24,C0122,P1001,Wireless Mouse,Electronics,2.0,799,0.1,1438.2,Debit Card,Cancelled
+O00902,2025-12-16,C0100,P1009,Office Chair,Furniture,2.0,8999,0.1,16198.2,Net Banking,Delivered
+O00903,2025-05-28,C0115,P1003,USB-C Hub,Electronics,4.0,1599,0.0,6396.0,Net Banking,Delivered
+O00904,2025-09-30,C0091,P1009,Office Chair,Furniture,1.0,8999,0.0,8999.0,Net Banking,Returned
+O00905,2025-05-17,C0026,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,Debit Card,Returned
+O00906,2025-12-11,C0050,P1007,Cotton T-Shirt,Fashion,4.0,699,0.0,2796.0,Cash on Delivery,Delivered
+O00907,2025-01-06,C0003,P1003,USB-C Hub,Electronics,3.0,1599,0.15,4077.45,UPI,Delivered
+O00908,2025-02-23,C0115,P1007,Cotton T-Shirt,Fashion,1.0,699,0.15,594.15,Debit Card,Delivered
+O00909,2025-01-18,C0007,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.0,3897.0,Cash on Delivery,Delivered
+O00910,2025-11-23,C0032,P1001,Wireless Mouse,Electronics,2.0,799,0.15,1358.3,UPI,Delivered
+O00911,2025-12-03,C0145,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Credit Card,Delivered
+O00912,2025-08-28,C0020,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,Net Banking,Delivered
+O00913,2025-03-24,C0019,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,Debit Card,Delivered
+O00914,2025-01-31,C0067,P1007,Cotton T-Shirt,Fashion,4.0,699,0.05,2656.2,Debit Card,Delivered
+O00915,2025-04-13,C0101,P1008,Notebook Set,Stationery,1.0,299,0.1,269.1,Credit Card,Cancelled
+O00916,2025-08-09,C0056,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.15,4248.3,Cash on Delivery,Delivered
+O00917,2025-01-18,C0019,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,UPI,Returned
+O00918,2025-09-12,C0039,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.0,5196.0,UPI,Delivered
+O00919,2025-12-25,C0085,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Net Banking,Returned
+O00920,2025-08-12,C0104,P1001,Wireless Mouse,Electronics,4.0,799,0.1,2876.4,UPI,Returned
+O00921,2025-12-19,C0124,P1004,Water Bottle,Home & Kitchen,1.0,499,0.1,449.1,UPI,Returned
+O00922,2025-12-16,C0078,P1009,Office Chair,Furniture,3.0,8999,0.05,25647.15,Net Banking,Delivered
+O00923,2025-06-24,C0021,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Net Banking,Delivered
+O00924,2025-01-21,C0099,P1004,Water Bottle,Home & Kitchen,2.0,499,0.15,848.3,Credit Card,Delivered
+O00925,2025-09-07,C0022,P1007,Cotton T-Shirt,Fashion,1.0,699,0.05,664.05,Net Banking,Delivered
+O00926,2025-01-13,C0062,P1003,USB-C Hub,Electronics,1.0,1599,0.0,1599.0,Net Banking,Cancelled
+O00927,2025-10-01,C0116,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.1,6747.3,UPI,Delivered
+O00928,2025-01-22,C0104,P1006,Running Shoes,Fashion,1.0,3299,0.05,3134.05,UPI,Delivered
+O00929,2025-03-18,C0149,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,Credit Card,Delivered
+O00930,2025-12-01,C0005,P1001,Wireless Mouse,Electronics,2.0,799,0.1,1438.2,Net Banking,Returned
+O00931,2025-01-08,C0045,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,UPI,Delivered
+O00932,2025-03-29,C0017,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.15,8496.6,UPI,Delivered
+O00933,2025-04-14,C0110,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Debit Card,Cancelled
+O00934,2025-10-07,C0036,P1006,Running Shoes,Fashion,1.0,3299,0.15,2804.15,Debit Card,Delivered
+O00935,2025-02-02,C0031,P1001,Wireless Mouse,Electronics,2.0,799,0.05,1518.1,Debit Card,Delivered
+O00936,2025-10-11,C0043,P1007,Cotton T-Shirt,Fashion,2.0,699,0.05,1328.1,Net Banking,Delivered
+O00937,2025-02-21,C0097,P1010,Backpack,Fashion,1.0,1899,0.0,1899.0,Credit Card,Delivered
+O00938,2025-01-04,C0046,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,UPI,Returned
+O00939,2025-12-21,C0033,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,Credit Card,Delivered
+O00940,2025-05-03,C0045,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.1,4676.4,Cash on Delivery,Delivered
+O00941,2025-11-10,C0023,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Debit Card,Delivered
+O00942,2025-05-01,C0050,P1007,Cotton T-Shirt,Fashion,1.0,699,0.15,594.15,UPI,Returned
+O00943,2025-09-17,C0057,P1002,Mechanical Keyboard,Electronics,3.0,2499,0.15,6372.45,Net Banking,Delivered
+O00944,2025-02-27,C0039,P1005,Desk Lamp,Home & Kitchen,1.0,1299,0.0,1299.0,Net Banking,Cancelled
+O00945,2025-01-28,C0094,P1003,USB-C Hub,Electronics,2.0,1599,0.0,3198.0,Debit Card,Delivered
+O00946,2025-11-12,C0117,P1007,Cotton T-Shirt,Fashion,3.0,699,0.05,1992.15,UPI,Delivered
+O00947,2025-01-15,C0125,P1001,Wireless Mouse,Electronics,2.0,799,0.0,1598.0,Cash on Delivery,Delivered
+O00948,2025-10-31,C0149,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.1,4498.2,Debit Card,Cancelled
+O00949,2025-02-26,C0084,P1004,Water Bottle,Home & Kitchen,3.0,499,0.0,1497.0,Credit Card,Delivered
+O00950,2025-07-12,C0057,P1004,Water Bottle,Home & Kitchen,4.0,499,0.0,1996.0,UPI,Cancelled
+O00951,2025-08-12,C0038,P1010,Backpack,Fashion,4.0,1899,0.0,7596.0,Credit Card,Returned
+O00952,2025-07-11,C0035,P1008,Notebook Set,Stationery,2.0,299,0.1,538.2,Net Banking,Delivered
+O00953,2025-06-21,C0033,P1006,Running Shoes,Fashion,3.0,3299,0.0,9897.0,UPI,Returned
+O00954,2025-02-26,C0120,P1001,Wireless Mouse,Electronics,3.0,799,0.0,2397.0,Net Banking,Cancelled
+O00955,2025-06-01,C0041,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Cash on Delivery,Delivered
+O00956,2025-07-30,C0134,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Net Banking,Delivered
+O00957,2025-05-23,C0004,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Net Banking,Delivered
+O00958,2025-10-24,C0057,P1004,Water Bottle,Home & Kitchen,3.0,499,0.1,1347.3,Cash on Delivery,Delivered
+O00959,2025-01-23,C0011,P1010,Backpack,Fashion,1.0,1899,0.1,1709.1,Net Banking,Returned
+O00960,2025-07-21,C0123,P1001,Wireless Mouse,Electronics,4.0,799,0.15,2716.6,UPI,Cancelled
+O00961,2025-10-13,C0004,P1008,Notebook Set,Stationery,2.0,299,0.0,598.0,Net Banking,Delivered
+O00962,2025-05-03,C0024,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,UPI,Cancelled
+O00963,2025-10-20,C0150,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.1,2338.2,UPI,Cancelled
+O00964,2025-04-05,C0095,P1008,Notebook Set,Stationery,2.0,299,0.1,538.2,Net Banking,Delivered
+O00965,2025-09-29,C0009,P1002,Mechanical Keyboard,Electronics,4.0,2499,0.05,9496.2,Debit Card,Cancelled
+O00966,2025-11-14,C0086,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.0,2598.0,UPI,Returned
+O00967,2025-07-16,C0094,P1006,Running Shoes,Fashion,1.0,3299,0.0,3299.0,Net Banking,Returned
+O00968,2025-03-31,C0144,P1001,Wireless Mouse,Electronics,3.0,799,0.05,2277.15,UPI,Returned
+O00969,2025-05-03,C0139,P1004,Water Bottle,Home & Kitchen,2.0,499,0.05,948.1,UPI,Cancelled
+O00970,2025-06-14,C0091,P1010,Backpack,Fashion,2.0,1899,0.0,3798.0,Debit Card,Returned
+O00971,2025-02-02,C0096,P1007,Cotton T-Shirt,Fashion,3.0,699,0.0,2097.0,Debit Card,Cancelled
+O00972,2025-12-30,C0137,P1008,Notebook Set,Stationery,1.0,299,0.1,269.1,Cash on Delivery,Delivered
+O00973,2025-04-07,C0118,P1008,Notebook Set,Stationery,3.0,299,0.0,897.0,UPI,Delivered
+O00974,2025-02-09,C0028,P1007,Cotton T-Shirt,Fashion,2.0,699,0.05,1328.1,Credit Card,Delivered
+O00975,2025-03-19,C0053,P1002,Mechanical Keyboard,Electronics,2.0,2499,0.1,4498.2,Cash on Delivery,Delivered
+O00976,2025-03-09,C0122,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.15,4416.6,Debit Card,Cancelled
+O00977,2025-04-07,C0017,P1008,Notebook Set,Stationery,1.0,299,0.05,284.05,UPI,Delivered
+O00978,2025-10-24,C0088,P1009,Office Chair,Furniture,3.0,8999,0.1,24297.3,Debit Card,Cancelled
+O00979,2025-06-05,C0146,P1010,Backpack,Fashion,4.0,1899,0.1,6836.4,Credit Card,Delivered
+O00980,2025-09-05,C0096,P1003,USB-C Hub,Electronics,3.0,1599,0.0,4797.0,Debit Card,Delivered
+O00981,2025-08-22,C0043,P1003,USB-C Hub,Electronics,3.0,1599,0.05,4557.15,Cash on Delivery,Delivered
+O00982,2025-03-31,C0040,P1009,Office Chair,Furniture,3.0,8999,0.0,26997.0,Credit Card,Delivered
+O00983,2025-10-22,C0033,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.05,2374.05,Net Banking,Delivered
+O00984,2025-10-15,C0009,P1006,Running Shoes,Fashion,2.0,3299,0.0,6598.0,Debit Card,Delivered
+O00985,2025-10-04,C0042,P1003,USB-C Hub,Electronics,3.0,1599,0.1,4317.3,Cash on Delivery,Delivered
+O00986,2025-09-13,C0038,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.1,2249.1,Net Banking,Delivered
+O00987,2025-09-17,C0085,P1003,USB-C Hub,Electronics,1.0,1599,0.15,1359.15,Debit Card,Cancelled
+O00988,2025-08-15,C0087,P1005,Desk Lamp,Home & Kitchen,2.0,1299,0.15,2208.3,UPI,Cancelled
+O00989,2025-03-01,C0079,P1001,Wireless Mouse,Electronics,2.0,799,0.15,1358.3,UPI,Cancelled
+O00990,2025-07-02,C0024,P1010,Backpack,Fashion,2.0,1899,0.1,3418.2,Debit Card,Delivered
+O00991,2025-09-27,C0057,P1010,Backpack,Fashion,2.0,1899,0.15,3228.3,Debit Card,Delivered
+O00992,2025-08-17,C0023,P1001,Wireless Mouse,Electronics,1.0,799,0.15,679.15,Cash on Delivery,Cancelled
+O00993,2025-11-05,C0131,P1004,Water Bottle,Home & Kitchen,4.0,499,0.05,1896.2,UPI,Delivered
+O00994,2025-07-09,C0099,P1007,Cotton T-Shirt,Fashion,2.0,699,0.1,1258.2,Debit Card,Delivered
+O00995,2025-06-07,C0115,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.05,3702.15,Cash on Delivery,Delivered
+O00996,2025-08-15,C0074,P1004,Water Bottle,Home & Kitchen,4.0,499,0.1,1796.4,Credit Card,Cancelled
+O00997,2025-11-03,C0023,P1007,Cotton T-Shirt,Fashion,2.0,699,0.15,1188.3,Credit Card,Delivered
+O00998,2025-06-21,C0017,P1005,Desk Lamp,Home & Kitchen,4.0,1299,0.15,4416.6,Cash on Delivery,Cancelled
+O00999,2025-11-24,C0070,P1002,Mechanical Keyboard,Electronics,1.0,2499,0.1,2249.1,Net Banking,Delivered
+O01000,2025-03-12,C0052,P1009,Office Chair,Furniture,4.0,8999,0.15,30596.6,Credit Card,Cancelled
+O00011,2025-10-03,C0055,P1008,Notebook Set,Stationery,1.0,299,0.0,299.0,Cash on Delivery,Delivered
+O00026,2025-07-24,C0138,P1005,Desk Lamp,Home & Kitchen,3.0,1299,0.15,3312.45,Debit Card,Delivered
+O00041,2025-10-14,C0082,P1003,USB-C Hub,Electronics,4.0,1599,0.15,5436.6,Net Banking,Returned

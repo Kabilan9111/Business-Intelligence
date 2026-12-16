@@ -2,7 +2,29 @@ import { ROLE_CONFIGS } from '../config/roles';
 import type { AuthResult, AuthSession, LoginCredentials, UserRole } from '../types/auth';
 
 const SESSION_STORAGE_KEY = 'bi_auth_session_v1';
+const TOKEN_STORAGE_KEY = 'bi_access_token_v1';
 const SESSION_TTL_MS = 8 * 60 * 60 * 1000; // 8 hours
+
+export function getStoredAccessToken(): string | null {
+  return sessionStorage.getItem(TOKEN_STORAGE_KEY);
+}
+
+export function clearStoredAuth(): void {
+  sessionStorage.removeItem(SESSION_STORAGE_KEY);
+  sessionStorage.removeItem(TOKEN_STORAGE_KEY);
+}
+
+function isTokenExpired(token: string): boolean {
+  try {
+    const parts = token.split('.');
+    if (parts.length !== 3) return true;
+    const payload = JSON.parse(atob(parts[1].replace(/-/g, '+').replace(/_/g, '/'))) as { exp?: number };
+    if (typeof payload.exp !== 'number') return false;
+    return payload.exp * 1000 <= Date.now();
+  } catch {
+    return true;
+  }
+}
 
 /**
  * Backend-agnostic authentication adapter interface.
@@ -106,21 +128,62 @@ export class DemoAuthAdapter implements AuthAdapter {
       sessionId: generateSessionId(),
     };
 
+    // Authenticate with the backend API to obtain a valid signed JWT token
+    let accessToken: string | null = null;
+    try {
+      const tokenResp = await fetch('/api/v1/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          username: expectedAccount.username,
+          password: credentials.password,
+          role: expectedAccount.role,
+        }),
+      });
+      if (!tokenResp.ok) {
+        const errPayload = (await tokenResp.json().catch(() => ({}))) as { detail?: string };
+        return {
+          success: false,
+          error: errPayload.detail ?? 'Authentication failed on server. Please verify your credentials.',
+        };
+      }
+      const tokenData = (await tokenResp.json()) as { access_token?: string };
+      accessToken = tokenData.access_token ?? null;
+    } catch {
+      return {
+        success: false,
+        error: 'Unable to reach the authentication server. Please ensure the backend is running.',
+      };
+    }
+
+    if (!accessToken) {
+      return {
+        success: false,
+        error: 'Authentication server did not return a valid access token.',
+      };
+    }
+
     sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(session));
+    sessionStorage.setItem(TOKEN_STORAGE_KEY, accessToken);
+
     return { success: true, session };
   }
 
   async logout(): Promise<void> {
-    sessionStorage.removeItem(SESSION_STORAGE_KEY);
+    clearStoredAuth();
   }
 
   getSession(): AuthSession | null {
     try {
       const raw = sessionStorage.getItem(SESSION_STORAGE_KEY);
-      if (!raw) return null;
+      const token = sessionStorage.getItem(TOKEN_STORAGE_KEY);
+      if (!raw || !token || isTokenExpired(token)) {
+        clearStoredAuth();
+        return null;
+      }
       const parsed: unknown = JSON.parse(raw);
       if (!isValidSessionPayload(parsed)) {
-        sessionStorage.removeItem(SESSION_STORAGE_KEY);
+        clearStoredAuth();
         return null;
       }
       // Re-hydrate canonical permissions from role config so tampered storage cannot escalate privileges

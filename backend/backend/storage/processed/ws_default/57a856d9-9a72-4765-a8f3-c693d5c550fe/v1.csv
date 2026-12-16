@@ -1,0 +1,5 @@
+order_id,order_date,customer_id,amount,status
+ORD-101,2026-01-10,CUST-01,240.5,Completed
+ORD-102,2026-01-11,CUST-02,129.0,Completed
+ORD-102,2026-01-11,CUST-02,129.0,Completed
+ORD-103,2026-01-12,CUST-03,,Pending

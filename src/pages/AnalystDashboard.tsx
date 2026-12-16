@@ -1,3 +1,4 @@
+import { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Database,
@@ -10,8 +11,10 @@ import {
   Upload,
   Wand2,
 } from 'lucide-react';
+import { DatasetWorkspaceModal, type DatasetModalMode } from '../components/datasets/DatasetWorkspaceModal';
 import { BRAND_NAME, ROLE_CONFIGS } from '../config/roles';
 import { useAuth } from '../context/AuthContext';
+import { listDatasets } from '../services/datasetsApi';
 import type { Permission } from '../types/auth';
 
 interface WorkspaceModule {
@@ -79,9 +82,37 @@ export function AnalystDashboard() {
   const navigate = useNavigate();
   const roleConfig = ROLE_CONFIGS.analyst;
 
+  const [datasetCount, setDatasetCount] = useState<number | null>(null);
+  const [modalOpen, setModalOpen] = useState(false);
+  const [modalMode, setModalMode] = useState<DatasetModalMode>('upload');
+  const [sqlTargetDataset, setSqlTargetDataset] = useState<{ id: string; name: string } | null>(null);
+
+  const refreshDatasetCount = useCallback(async () => {
+    try {
+      const items = await listDatasets();
+      setDatasetCount(items.length);
+    } catch {
+      // Keep default status text when backend is offline
+    }
+  }, []);
+
+  useEffect(() => {
+    void refreshDatasetCount();
+  }, [refreshDatasetCount]);
+
   const handleLogout = async () => {
     await logout();
     navigate('/login', { replace: true });
+  };
+
+  const openModule = (permission: Permission) => {
+    if (permission === 'datasets:upload') {
+      setModalMode('upload');
+      setModalOpen(true);
+    } else if (permission === 'datasets:manage') {
+      setModalMode('manage');
+      setModalOpen(true);
+    }
   };
 
   return (
@@ -129,14 +160,41 @@ export function AnalystDashboard() {
           {ANALYST_MODULES.map((mod) => {
             const Icon = mod.icon;
             const allowed = hasPermission(mod.permission);
+            const isDatasetModule =
+              mod.permission === 'datasets:upload' || mod.permission === 'datasets:manage';
+
+            let statusText = mod.status;
+            if (mod.permission === 'datasets:manage' && datasetCount !== null) {
+              statusText = `${datasetCount} active source${datasetCount === 1 ? '' : 's'}`;
+            } else if (mod.permission === 'sql:execute' && sqlTargetDataset) {
+              statusText = `Selected: ${sqlTargetDataset.name}`;
+            }
+
             return (
-              <article key={mod.permission} className="module-card">
+              <article
+                key={mod.permission}
+                className="module-card"
+                onClick={allowed && isDatasetModule ? () => openModule(mod.permission) : undefined}
+                onKeyDown={
+                  allowed && isDatasetModule
+                    ? (e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          openModule(mod.permission);
+                        }
+                      }
+                    : undefined
+                }
+                role={allowed && isDatasetModule ? 'button' : undefined}
+                tabIndex={allowed && isDatasetModule ? 0 : undefined}
+                style={allowed && isDatasetModule ? { cursor: 'pointer' } : undefined}
+              >
                 <div className="module-card__top">
                   <div className="module-card__icon">
                     <Icon size={18} strokeWidth={1.6} aria-hidden="true" />
                   </div>
                   <span className="module-card__status">
-                    {allowed ? mod.status : 'Restricted'}
+                    {allowed ? statusText : 'Restricted'}
                   </span>
                 </div>
                 <h2 className="module-card__title">{mod.title}</h2>
@@ -149,6 +207,14 @@ export function AnalystDashboard() {
           })}
         </section>
       </main>
+
+      <DatasetWorkspaceModal
+        isOpen={modalOpen}
+        initialMode={modalMode}
+        onClose={() => setModalOpen(false)}
+        onDatasetsChanged={() => void refreshDatasetCount()}
+        onOpenInSqlAnalysis={(id, name) => setSqlTargetDataset({ id, name })}
+      />
     </div>
   );
 }

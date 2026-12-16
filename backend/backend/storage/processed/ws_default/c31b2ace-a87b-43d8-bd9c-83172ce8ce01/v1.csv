@@ -1,0 +1,5 @@
+order_id,order_date,amount,customer
+1001,2026-01-05,120.5,Alice
+1002,2026-01-06,89.0,Bob
+1002,2026-01-06,89.0,Bob
+1003,2026-01-07,,Charlie
